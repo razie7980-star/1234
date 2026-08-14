@@ -1,0 +1,4816 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- ===== SEO & META TAGS ===== -->
+    <title>بردیا | BARDIA AI - هوش مصنوعی آینده و دستیار هوشمند فارسی</title>
+    <meta name="description" content="بردیا (BARDIA AI) یک دستیار هوشمند فارسی فوق‌پیشرفته برای گفتگو، تولید تصویر، کدنویسی، تحلیل داده و ایده‌پردازی است. آینده هوش مصنوعی در اختیار شما." />
+    <meta name="keywords" content="بردیا, BARDIA, هوش مصنوعی, دستیار هوشمند, چت بات فارسی, تولید تصویر, کدنویسی, AI, هوش مصنوعی فارسی, محمد حسین زمانی" />
+    <meta name="author" content="محمد حسین زمانی" />
+    <meta name="robots" content="index, follow" />
+    <meta name="googlebot" content="index, follow" />
+    
+    <!-- ===== Open Graph ===== -->
+    <meta property="og:title" content="بردیا | BARDIA AI - هوش مصنوعی آینده" />
+    <meta property="og:description" content="دستیار هوشمند فارسی برای گفتگو، تولید تصویر، کدنویسی و ایده‌پردازی" />
+    <meta property="og:image" content="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" />
+    <meta property="og:url" content="https://eitaaman.ir.litesite.ir/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:site_name" content="بردیا | BARDIA AI" />
+    
+    <!-- ===== Twitter Card ===== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="بردیا | BARDIA AI - هوش مصنوعی آینده" />
+    <meta name="twitter:description" content="دستیار هوشمند فارسی برای گفتگو، تولید تصویر، کدنویسی و ایده‌پردازی" />
+    <meta name="twitter:image" content="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" />
+    
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/png" href="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" />
+    <link rel="apple-touch-icon" href="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" />
+    <link rel="shortcut icon" href="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" />
+    
+    <!-- ===== JSON-LD ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "بردیا | BARDIA AI",
+        "description": "دستیار هوشمند فارسی برای گفتگو، تولید تصویر، کدنویسی و ایده‌پردازی",
+        "applicationCategory": "AI Assistant",
+        "operatingSystem": "All",
+        "author": {
+            "@type": "Person",
+            "name": "محمد حسین زمانی"
+        },
+        "image": "https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png",
+        "url": "https://eitaaman.ir.litesite.ir/"
+    }
+    </script>
+    
+    <style>
+        /* ============================================================
+                   بخش 1: استایل‌های صفحه لندینگ (طراحی جدید)
+                   ============================================================ */
+        
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #050505;
+            --dark: #111111;
+            --blue: #00BFFF;
+            --red: #FF003C;
+            --purple: #8A2BE2;
+            --white: #FFFFFF;
+            --glass-bg: rgba(255, 255, 255, 0.04);
+            --glass-border: rgba(255, 255, 255, 0.08);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--black);
+            color: var(--white);
+            overflow-x: hidden;
+            line-height: 1.6;
+            cursor: none;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--black);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--blue);
+            border-radius: 10px;
+            box-shadow: 0 0 20px var(--blue);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ===== CUSTOM CURSOR ===== */
+        #cursor-dot {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            background: var(--blue);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            box-shadow: 0 0 30px var(--blue), 0 0 60px var(--blue);
+            transition: width 0.2s, height 0.2s, background 0.2s;
+            transform: translate(-50%, -50%);
+        }
+
+        #cursor-circle {
+            position: fixed;
+            width: 40px;
+            height: 40px;
+            border: 1.5px solid rgba(0, 191, 255, 0.3);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9998;
+            transition: width 0.4s, height 0.4s, border-color 0.4s, transform 0.2s;
+            transform: translate(-50%, -50%);
+            backdrop-filter: blur(2px);
+        }
+
+        /* ===== ANIMATED BACKGROUND ===== */
+        #bg-canvas {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .bg-blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.3;
+            animation: floatBlob 20s ease-in-out infinite alternate;
+        }
+
+        .bg-blob:nth-child(1) {
+            width: 600px;
+            height: 600px;
+            background: var(--blue);
+            top: -10%;
+            left: -10%;
+            animation-duration: 25s;
+        }
+
+        .bg-blob:nth-child(2) {
+            width: 500px;
+            height: 500px;
+            background: var(--red);
+            bottom: -10%;
+            right: -10%;
+            animation-duration: 30s;
+            animation-delay: -5s;
+        }
+
+        .bg-blob:nth-child(3) {
+            width: 400px;
+            height: 400px;
+            background: var(--purple);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-duration: 35s;
+            animation-delay: -10s;
+        }
+
+        @keyframes floatBlob {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+            33% {
+                transform: translate(80px, -60px) scale(1.1);
+            }
+            66% {
+                transform: translate(-60px, 80px) scale(0.9);
+            }
+            100% {
+                transform: translate(40px, -40px) scale(1.05);
+            }
+        }
+
+        .bg-grid {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(0, 191, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 191, 255, 0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            animation: gridMove 40s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(60px, 60px);
+            }
+        }
+
+        .bg-particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: var(--blue);
+            border-radius: 50%;
+            box-shadow: 0 0 12px var(--blue);
+            animation: particleFloat 15s linear infinite;
+            opacity: 0.4;
+        }
+
+        .bg-particle:nth-child(1) {
+            top: 20%;
+            left: 10%;
+            animation-duration: 18s;
+            width: 4px;
+            height: 4px;
+        }
+        .bg-particle:nth-child(2) {
+            top: 70%;
+            left: 80%;
+            animation-duration: 22s;
+            animation-delay: -4s;
+            background: var(--red);
+            box-shadow: 0 0 12px var(--red);
+        }
+        .bg-particle:nth-child(3) {
+            top: 40%;
+            left: 50%;
+            animation-duration: 20s;
+            animation-delay: -8s;
+            background: var(--purple);
+            box-shadow: 0 0 12px var(--purple);
+        }
+        .bg-particle:nth-child(4) {
+            top: 80%;
+            left: 20%;
+            animation-duration: 25s;
+            animation-delay: -12s;
+        }
+        .bg-particle:nth-child(5) {
+            top: 10%;
+            left: 70%;
+            animation-duration: 16s;
+            animation-delay: -3s;
+            background: var(--red);
+            box-shadow: 0 0 12px var(--red);
+        }
+        .bg-particle:nth-child(6) {
+            top: 50%;
+            left: 30%;
+            animation-duration: 28s;
+            animation-delay: -7s;
+            background: var(--purple);
+            box-shadow: 0 0 12px var(--purple);
+        }
+        .bg-particle:nth-child(7) {
+            top: 30%;
+            left: 90%;
+            animation-duration: 19s;
+            animation-delay: -2s;
+        }
+        .bg-particle:nth-child(8) {
+            top: 90%;
+            left: 60%;
+            animation-duration: 24s;
+            animation-delay: -9s;
+            background: var(--red);
+            box-shadow: 0 0 12px var(--red);
+        }
+        .bg-particle:nth-child(9) {
+            top: 15%;
+            left: 40%;
+            animation-duration: 21s;
+            animation-delay: -5s;
+            background: var(--purple);
+            box-shadow: 0 0 12px var(--purple);
+        }
+        .bg-particle:nth-child(10) {
+            top: 60%;
+            left: 10%;
+            animation-duration: 26s;
+            animation-delay: -11s;
+        }
+
+        @keyframes particleFloat {
+            0% {
+                transform: translate(0, 0) scale(1);
+                opacity: 0.2;
+            }
+            25% {
+                transform: translate(60px, -80px) scale(1.4);
+                opacity: 0.7;
+            }
+            50% {
+                transform: translate(-40px, 60px) scale(0.8);
+                opacity: 0.3;
+            }
+            75% {
+                transform: translate(80px, 40px) scale(1.2);
+                opacity: 0.6;
+            }
+            100% {
+                transform: translate(-20px, -60px) scale(1);
+                opacity: 0.2;
+            }
+        }
+
+        .neural-lines {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            opacity: 0.15;
+        }
+
+        .neural-line {
+            position: absolute;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--blue), var(--purple), transparent);
+            border-radius: 50%;
+            animation: neuralMove 12s linear infinite;
+        }
+
+        .neural-line:nth-child(1) {
+            width: 40%;
+            top: 25%;
+            left: -20%;
+            animation-duration: 14s;
+        }
+        .neural-line:nth-child(2) {
+            width: 30%;
+            top: 55%;
+            right: -15%;
+            animation-duration: 18s;
+            animation-delay: -4s;
+            background: linear-gradient(90deg, transparent, var(--red), var(--blue), transparent);
+        }
+        .neural-line:nth-child(3) {
+            width: 35%;
+            top: 75%;
+            left: -10%;
+            animation-duration: 16s;
+            animation-delay: -8s;
+            background: linear-gradient(90deg, transparent, var(--purple), var(--red), transparent);
+        }
+        .neural-line:nth-child(4) {
+            width: 25%;
+            top: 40%;
+            right: -20%;
+            animation-duration: 20s;
+            animation-delay: -12s;
+        }
+
+        @keyframes neuralMove {
+            0% {
+                transform: translateX(0) scaleX(1);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateX(120vw) scaleX(0.8);
+                opacity: 0;
+            }
+        }
+
+        .glow-circle {
+            position: absolute;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 191, 255, 0.1);
+            animation: glowPulse 8s ease-in-out infinite;
+        }
+
+        .glow-circle:nth-child(1) {
+            width: 300px;
+            height: 300px;
+            top: 15%;
+            right: 5%;
+            border-color: rgba(0, 191, 255, 0.08);
+            animation-delay: 0s;
+        }
+
+        .glow-circle:nth-child(2) {
+            width: 200px;
+            height: 200px;
+            bottom: 20%;
+            left: 8%;
+            border-color: rgba(255, 0, 60, 0.08);
+            animation-delay: -3s;
+        }
+
+        .glow-circle:nth-child(3) {
+            width: 400px;
+            height: 400px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border-color: rgba(138, 43, 226, 0.05);
+            animation-delay: -6s;
+        }
+
+        @keyframes glowPulse {
+            0%,
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 0.3;
+            }
+            50% {
+                transform: scale(1.2) rotate(180deg);
+                opacity: 0.6;
+            }
+        }
+
+        /* ===== MAIN WRAPPER ===== */
+        .main-wrapper {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+        }
+
+        /* ===== GLASS HEADER ===== */
+        .glass-header {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 1300px;
+            padding: 10px 30px;
+            background: rgba(5, 5, 5, 0.55);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 100;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+            transition: all 0.3s ease;
+        }
+
+        .glass-header.scrolled {
+            background: rgba(5, 5, 5, 0.85);
+            border-color: rgba(0, 191, 255, 0.15);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8), 0 0 30px rgba(0, 191, 255, 0.05);
+        }
+
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header-logo-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.15);
+        }
+
+        .header-logo-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .header-logo-text {
+            font-size: 1.6rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, var(--blue), var(--red), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+        }
+
+        .header-logo-text::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -4px;
+            right: -4px;
+            bottom: -2px;
+            background: linear-gradient(90deg, transparent, rgba(0, 191, 255, 0.2), transparent);
+            filter: blur(8px);
+            z-index: -1;
+            animation: logoGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes logoGlow {
+            0%,
+            100% {
+                opacity: 0.3;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.8;
+                transform: scale(1.02);
+            }
+        }
+
+        .header-nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .header-nav a {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            position: relative;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .header-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--blue), var(--red));
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .header-nav a:hover {
+            color: var(--white);
+        }
+
+        .header-nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-glass {
+            padding: 10px 24px;
+            border-radius: 60px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--white);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-glass:hover {
+            background: rgba(0, 191, 255, 0.1);
+            border-color: var(--blue);
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            padding: 10px 28px;
+            border-radius: 60px;
+            border: none;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            color: var(--white);
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, var(--red), var(--purple));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            border-radius: 60px;
+        }
+
+        .btn-primary:hover::before {
+            opacity: 1;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 50px rgba(0, 191, 255, 0.3);
+        }
+
+        .btn-primary span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .hamburger span {
+            width: 28px;
+            height: 2px;
+            background: var(--white);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 100px 5% 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+            align-items: center;
+        }
+
+        .hero-text {
+            animation: fadeInUp 1.2s ease 0.6s both;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 6px 20px;
+            border-radius: 60px;
+            background: rgba(0, 191, 255, 0.08);
+            border: 1px solid rgba(0, 191, 255, 0.15);
+            color: var(--blue);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-title {
+            font-size: clamp(2.8rem, 7vw, 5.5rem);
+            font-weight: 900;
+            line-height: 1.05;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .hero-title .gradient-text {
+            background: linear-gradient(135deg, var(--blue), var(--red), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 4s ease infinite;
+            background-size: 300% 300%;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.6);
+            max-width: 500px;
+            line-height: 1.8;
+            margin-bottom: 36px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-btn-primary {
+            padding: 16px 40px;
+            border-radius: 60px;
+            border: none;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 0 40px rgba(0, 191, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-btn-primary::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, var(--red), var(--purple));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .hero-btn-primary:hover::before {
+            opacity: 1;
+        }
+
+        .hero-btn-primary:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 0 60px rgba(0, 191, 255, 0.3);
+        }
+
+        .hero-btn-primary span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-btn-secondary {
+            padding: 16px 40px;
+            border-radius: 60px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.02);
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--blue);
+            transform: translateY(-4px);
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.1);
+        }
+
+        /* ===== AI VISUAL ===== */
+        .ai-visual {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            min-height: 500px;
+            animation: fadeInUp 1.2s ease 0.8s both;
+        }
+
+        .ai-core {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            position: relative;
+            background: radial-gradient(circle at 30% 30%, rgba(0, 191, 255, 0.15), rgba(138, 43, 226, 0.05));
+            border: 1px solid rgba(0, 191, 255, 0.1);
+            box-shadow: 0 0 80px rgba(0, 191, 255, 0.05), inset 0 0 80px rgba(0, 191, 255, 0.02);
+            animation: corePulse 4s ease-in-out infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ai-core-logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 60px rgba(0, 191, 255, 0.3);
+            border: 2px solid rgba(0, 191, 255, 0.2);
+        }
+
+        .ai-core-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        @keyframes corePulse {
+            0%,
+            100% {
+                box-shadow: 0 0 80px rgba(0, 191, 255, 0.05), inset 0 0 80px rgba(0, 191, 255, 0.02);
+            }
+            50% {
+                box-shadow: 0 0 120px rgba(0, 191, 255, 0.1), inset 0 0 100px rgba(0, 191, 255, 0.05);
+            }
+        }
+
+        .ai-core::before {
+            content: '';
+            position: absolute;
+            inset: 30px;
+            border-radius: 50%;
+            border: 2px solid rgba(0, 191, 255, 0.08);
+            animation: ringRotate 20s linear infinite;
+        }
+
+        .ai-core::after {
+            content: '';
+            position: absolute;
+            inset: 60px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(255, 0, 60, 0.06);
+            animation: ringRotate 15s linear infinite reverse;
+        }
+
+        @keyframes ringRotate {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .ai-ring {
+            position: absolute;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 191, 255, 0.06);
+            animation: ringFloat 6s ease-in-out infinite;
+        }
+
+        .ai-ring:nth-child(1) {
+            width: 400px;
+            height: 400px;
+            top: -40px;
+            left: -40px;
+            animation-delay: 0s;
+        }
+
+        .ai-ring:nth-child(2) {
+            width: 480px;
+            height: 480px;
+            top: -80px;
+            left: -80px;
+            animation-delay: -2s;
+            border-color: rgba(255, 0, 60, 0.05);
+        }
+
+        .ai-ring:nth-child(3) {
+            width: 560px;
+            height: 560px;
+            top: -120px;
+            left: -120px;
+            animation-delay: -4s;
+            border-color: rgba(138, 43, 226, 0.05);
+        }
+
+        @keyframes ringFloat {
+            0%,
+            100% {
+                transform: rotate(0deg) scale(1);
+            }
+            50% {
+                transform: rotate(180deg) scale(1.05);
+            }
+        }
+
+        .ai-dot {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--blue);
+            box-shadow: 0 0 20px var(--blue);
+            animation: dotOrbit 8s linear infinite;
+        }
+
+        .ai-dot:nth-child(4) {
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            animation-duration: 8s;
+            background: var(--red);
+            box-shadow: 0 0 20px var(--red);
+        }
+
+        .ai-dot:nth-child(5) {
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            animation-duration: 8s;
+            animation-delay: -4s;
+            background: var(--purple);
+            box-shadow: 0 0 20px var(--purple);
+        }
+
+        .ai-dot:nth-child(6) {
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            animation-duration: 8s;
+            animation-delay: -2s;
+        }
+
+        .ai-dot:nth-child(7) {
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            animation-duration: 8s;
+            animation-delay: -6s;
+            background: var(--red);
+            box-shadow: 0 0 20px var(--red);
+        }
+
+        @keyframes dotOrbit {
+            0% {
+                transform: translateX(-50%) rotate(0deg) translateX(120px) rotate(0deg);
+            }
+            100% {
+                transform: translateX(-50%) rotate(360deg) translateX(120px) rotate(-360deg);
+            }
+        }
+
+        .ai-hex {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            background: linear-gradient(135deg, rgba(0, 191, 255, 0.08), rgba(138, 43, 226, 0.05));
+            border: 1px solid rgba(0, 191, 255, 0.05);
+            animation: hexFloat 6s ease-in-out infinite;
+        }
+
+        .ai-hex:nth-child(8) {
+            top: -30px;
+            right: 20px;
+            animation-delay: 0s;
+        }
+
+        .ai-hex:nth-child(9) {
+            bottom: -20px;
+            left: 30px;
+            animation-delay: -3s;
+            width: 40px;
+            height: 40px;
+            border-color: rgba(255, 0, 60, 0.05);
+        }
+
+        @keyframes hexFloat {
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.4;
+            }
+            50% {
+                transform: translateY(-20px) rotate(30deg);
+                opacity: 0.8;
+            }
+        }
+
+        .ai-glow {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(0, 191, 255, 0.06), transparent 70%);
+            animation: glowFloat 6s ease-in-out infinite;
+        }
+
+        .ai-glow:nth-child(10) {
+            top: -60px;
+            right: -60px;
+            animation-delay: 0s;
+            width: 300px;
+            height: 300px;
+        }
+
+        .ai-glow:nth-child(11) {
+            bottom: -40px;
+            left: -40px;
+            animation-delay: -3s;
+            background: radial-gradient(circle, rgba(255, 0, 60, 0.04), transparent 70%);
+        }
+
+        @keyframes glowFloat {
+            0%,
+            100% {
+                transform: scale(1) translate(0, 0);
+                opacity: 0.3;
+            }
+            50% {
+                transform: scale(1.2) translate(20px, -20px);
+                opacity: 0.6;
+            }
+        }
+
+        .ai-orbital {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            top: -90px;
+            left: -90px;
+            border-radius: 50%;
+            border: 1px dashed rgba(0, 191, 255, 0.04);
+            animation: orbitalSpin 30s linear infinite;
+        }
+
+        @keyframes orbitalSpin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* ===== FEATURES SECTION ===== */
+        .features {
+            padding: 100px 5% 80px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .features-header {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fadeInUp 1s ease both;
+        }
+
+        .features-header h2 {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .features-header p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 28px;
+            padding: 36px 28px;
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 0.8s ease both;
+            animation-delay: calc(var(--i, 0) * 0.1s);
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 28px;
+            padding: 1px;
+            background: linear-gradient(135deg, rgba(0, 191, 255, 0.1), rgba(138, 43, 226, 0.05));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        .feature-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 28px;
+            background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(0, 191, 255, 0.03), transparent 60%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+
+        .feature-card:hover::after {
+            opacity: 1;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: rgba(0, 191, 255, 0.2);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4), 0 0 40px rgba(0, 191, 255, 0.04);
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, rgba(0, 191, 255, 0.08), rgba(138, 43, 226, 0.05));
+            border: 1px solid rgba(0, 191, 255, 0.06);
+            transition: all 0.4s ease;
+        }
+
+        .feature-card:hover .feature-icon {
+            background: linear-gradient(135deg, rgba(0, 191, 255, 0.15), rgba(138, 43, 226, 0.1));
+            border-color: rgba(0, 191, 255, 0.15);
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.05);
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            padding: 40px 5% 30px;
+            border-top: 1px solid var(--glass-border);
+            background: rgba(5, 5, 5, 0.3);
+            backdrop-filter: blur(20px);
+            margin-top: 40px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-logo-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.1);
+        }
+
+        .footer-logo-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .footer-logo-text {
+            font-size: 1.8rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--blue), var(--red), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 16px;
+        }
+
+        .footer-social a {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.4s ease;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 1.1rem;
+        }
+
+        .footer-social a:hover {
+            border-color: var(--blue);
+            color: var(--white);
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .footer-copy {
+            color: rgba(255, 255, 255, 0.2);
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        /* ===== SCROLL ANIMATIONS ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px) scale(0.95);
+            transition: all 1s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* ============================================================
+                   بخش 2: استایل‌های صفحه چت بات (با سایدبار و تنظیمات کامل)
+                   ============================================================ */
+
+        /* چت بات مخفی در ابتدا */
+        #chatApp {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: var(--black);
+            flex-direction: column;
+        }
+
+        #chatApp.active {
+            display: flex;
+        }
+
+        /* ===== استایل‌های چت بات ===== */
+        .chat-container {
+            width: 100%;
+            height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            background: radial-gradient(circle at 80% 10%, rgba(255, 45, 45, .12), transparent 40%),
+                radial-gradient(circle at 20% 90%, rgba(0, 68, 255, .08), transparent 35%),
+                var(--black);
+            position: relative;
+        }
+
+        .chat-header {
+            flex: none;
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--glass-border);
+            background: rgba(10, 11, 16, .85);
+            backdrop-filter: blur(16px);
+            min-height: 68px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .chat-header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            min-width: 0;
+        }
+
+        .chat-logo {
+            width: 48px;
+            height: 48px;
+            flex: none;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(204, 0, 0, .35);
+            cursor: pointer;
+        }
+
+        .chat-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .chat-title {
+            min-width: 0;
+        }
+
+        .chat-title strong {
+            display: block;
+            font-size: 17px;
+            font-weight: 700;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            background: linear-gradient(90deg, #ff2d2d, #0044ff, #00ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .chat-title small {
+            font-size: 10px;
+            color: #777d8d;
+            display: block;
+            margin-top: 1px;
+        }
+
+        .chat-header-right {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .chat-icon-btn {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            color: #b6bac6;
+            border: 1px solid rgba(255, 255, 255, .08);
+            background: #101218;
+            transition: .15s;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .chat-icon-btn:active {
+            transform: scale(.92);
+        }
+
+        .chat-icon-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .settings-btn {
+            color: var(--purple);
+            border-color: rgba(138, 43, 226, 0.2);
+        }
+
+        .settings-btn:hover {
+            background: rgba(138, 43, 226, 0.1);
+            border-color: var(--purple);
+            box-shadow: 0 0 30px rgba(138, 43, 226, 0.1);
+        }
+
+        .menu-btn-header {
+            color: var(--blue);
+            border-color: rgba(0, 191, 255, 0.2);
+        }
+
+        .menu-btn-header:hover {
+            background: rgba(0, 191, 255, 0.1);
+            border-color: var(--blue);
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.1);
+        }
+
+        /* ===== دکمه ساخت تصویر - موبایل فرندلی ===== */
+        .image-btn-header {
+            color: #00ccff;
+            border-color: rgba(0, 204, 255, 0.25);
+            padding: 0 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+            font-size: 13px;
+            border-radius: 20px;
+            background: rgba(0, 204, 255, 0.08);
+            min-height: 40px;
+            min-width: 44px;
+            transition: all 0.25s ease;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .image-btn-header:hover {
+            background: rgba(0, 204, 255, 0.18);
+            border-color: #00ccff;
+            box-shadow: 0 0 30px rgba(0, 204, 255, 0.15);
+        }
+
+        .image-btn-header:active {
+            transform: scale(0.94);
+        }
+
+        .image-btn-header svg {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        .image-btn-text {
+            display: inline;
+        }
+
+        /* ===== دکمه ساخت تصویر - نسخه موبایل ===== */
+        @media (max-width: 600px) {
+            .image-btn-header {
+                padding: 0 10px;
+                min-height: 36px;
+                min-width: 38px;
+                font-size: 0;
+                gap: 0;
+                border-radius: 50%;
+                width: 38px;
+                justify-content: center;
+                background: rgba(0, 204, 255, 0.1);
+            }
+
+            .image-btn-header svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .image-btn-text {
+                display: none;
+            }
+
+            .image-btn-header:hover {
+                background: rgba(0, 204, 255, 0.2);
+            }
+
+            .chat-header-right {
+                gap: 4px;
+            }
+
+            .chat-icon-btn {
+                width: 36px;
+                height: 36px;
+            }
+
+            .chat-icon-btn svg {
+                width: 17px;
+                height: 17px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .image-btn-header {
+                width: 34px;
+                min-height: 34px;
+                padding: 0;
+                border-radius: 50%;
+            }
+
+            .image-btn-header svg {
+                width: 18px;
+                height: 18px;
+            }
+
+            .chat-icon-btn {
+                width: 32px;
+                height: 32px;
+            }
+
+            .chat-icon-btn svg {
+                width: 15px;
+                height: 15px;
+            }
+        }
+
+        /* Messages */
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 14px 12px 130px;
+            scroll-behavior: smooth;
+        }
+
+        .chat-messages::-webkit-scrollbar {
+            width: 4px;
+        }
+        .chat-messages::-webkit-scrollbar-thumb {
+            background: #2b2e39;
+            border-radius: 10px;
+        }
+
+        .chat-msg {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 22px;
+            animation: fadeUp .25s ease;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        .chat-avatar {
+            width: 36px;
+            height: 36px;
+            flex: none;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255, 255, 255, .08);
+            background: #101218;
+            overflow: hidden;
+        }
+
+        .chat-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .chat-avatar svg {
+            width: 20px;
+            height: 20px;
+            color: #fff;
+        }
+
+        .chat-msg-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .chat-msg-head {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 4px;
+        }
+
+        .chat-msg-head strong {
+            font-size: 13px;
+        }
+
+        .chat-msg-head time {
+            color: #777d8d;
+            font-size: 9px;
+        }
+
+        .chat-msg-text {
+            color: #e7e9ef;
+            line-height: 2;
+            white-space: pre-wrap;
+            word-break: break-word;
+            font-size: 14px;
+        }
+
+        .chat-msg.user .chat-msg-text {
+            padding: 12px 15px;
+            border-radius: 14px 4px 14px 14px;
+            background: linear-gradient(135deg, rgba(0, 68, 255, .8), rgba(0, 34, 170, .8));
+        }
+
+        .chat-msg-text img {
+            max-width: 100%;
+            border-radius: 12px;
+            margin: 6px 0;
+            border: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        /* Typing */
+        .typing-dots {
+            display: flex;
+            gap: 5px;
+            padding: 6px 0;
+        }
+
+        .typing-dots i {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #ff2d2d;
+            animation: dotBounce 1s infinite;
+        }
+
+        .typing-dots i:nth-child(2) {
+            animation-delay: .15s;
+        }
+        .typing-dots i:nth-child(3) {
+            animation-delay: .3s;
+        }
+
+        @keyframes dotBounce {
+            0%,
+            60%,
+            100% {
+                opacity: .3;
+                transform: translateY(0);
+            }
+            30% {
+                opacity: 1;
+                transform: translateY(-5px);
+            }
+        }
+
+        /* Composer */
+        .chat-composer-wrap {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 10px 10px calc(10px + env(safe-area-inset-bottom, 0px));
+            background: linear-gradient(transparent, rgba(10, 11, 16, .92) 30%, #0a0b10);
+            pointer-events: none;
+            z-index: 20;
+        }
+
+        .chat-composer {
+            pointer-events: auto;
+            background: rgba(19, 21, 29, .96);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 18px;
+            padding: 6px;
+            display: flex;
+            align-items: flex-end;
+            gap: 4px;
+            max-width: 700px;
+            margin: 0 auto;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, .4);
+        }
+
+        .chat-composer textarea {
+            flex: 1;
+            min-height: 40px;
+            max-height: 120px;
+            padding: 8px 6px;
+            color: #f4f6fb;
+            background: transparent;
+            resize: none;
+            line-height: 1.6;
+            font-size: 14px;
+            border: 0;
+            outline: 0;
+            font-family: inherit;
+        }
+
+        .chat-composer textarea::placeholder {
+            color: #6f7481;
+        }
+
+        .chat-composer .c-btn {
+            width: 40px;
+            height: 40px;
+            flex: none;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            color: #777d8d;
+            border: 1px solid transparent;
+            background: transparent;
+            transition: .15s;
+            cursor: pointer;
+        }
+
+        .chat-composer .c-btn:active {
+            color: #fff;
+        }
+
+        .chat-composer .c-btn svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .chat-composer .send-btn {
+            width: 40px;
+            height: 40px;
+            flex: none;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            color: #fff;
+            background: linear-gradient(135deg, #ff2d2d, #cc0000);
+            box-shadow: 0 4px 15px rgba(204, 0, 0, .3);
+            transition: .15s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .chat-composer .send-btn:disabled {
+            opacity: .35;
+            cursor: not-allowed;
+        }
+
+        .chat-composer .send-btn:active {
+            transform: scale(.92);
+        }
+
+        .chat-composer .c-btn.translate-btn {
+            color: #0044ff;
+        }
+        .chat-composer .c-btn.tools-btn {
+            color: #ff2d2d;
+        }
+        .chat-composer .c-btn.menu-btn {
+            color: #b6bac6;
+        }
+
+        .chat-composer-footer {
+            text-align: center;
+            font-size: 9px;
+            color: #555a67;
+            padding: 4px 0 2px;
+            pointer-events: auto;
+        }
+
+        /* Welcome */
+        .chat-welcome {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 60dvh;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .chat-welcome .logo-big {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 20px 50px rgba(204, 0, 0, .25);
+        }
+
+        .chat-welcome .logo-big img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .chat-welcome h1 {
+            font-size: 28px;
+            background: linear-gradient(90deg, #ff2d2d, #0044ff, #00ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .chat-welcome p {
+            color: #b6bac6;
+            max-width: 400px;
+            margin: 12px auto 24px;
+            line-height: 2;
+            font-size: 14px;
+        }
+
+        .chat-suggestion-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .chat-suggestion {
+            padding: 12px;
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 14px;
+            background: rgba(255, 255, 255, .03);
+            text-align: right;
+            color: #f4f6fb;
+            font-size: 13px;
+            transition: .2s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .chat-suggestion:active {
+            transform: scale(.97);
+            border-color: #ff2d2d;
+        }
+
+        .chat-suggestion .s-icon {
+            width: 36px;
+            height: 36px;
+            flex: none;
+            display: grid;
+            place-items: center;
+            border-radius: 10px;
+            color: #ff2d2d;
+            background: rgba(255, 45, 45, .1);
+        }
+
+        .chat-suggestion .s-icon svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .chat-suggestion strong {
+            display: block;
+            font-size: 13px;
+        }
+        .chat-suggestion small {
+            color: #777d8d;
+            font-size: 10px;
+        }
+
+        /* Toast */
+        .chat-toast {
+            position: fixed;
+            bottom: 90px;
+            left: 50%;
+            transform: translate(-50%, 20px);
+            padding: 10px 18px;
+            border-radius: 12px;
+            background: #20232d;
+            border: 1px solid rgba(255, 255, 255, .08);
+            color: #fff;
+            font-size: 13px;
+            opacity: 0;
+            transition: .3s;
+            pointer-events: none;
+            z-index: 200;
+            max-width: 90%;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .4);
+        }
+
+        .chat-toast.show {
+            opacity: 1;
+            transform: translate(-50%, 0);
+        }
+
+        /* ===== سایدبار چت ===== */
+        .chat-sidebar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: min(320px, 85vw);
+            background: rgba(10, 11, 16, .97);
+            backdrop-filter: blur(30px);
+            padding: 16px 14px;
+            border-left: 1px solid var(--glass-border);
+            transform: translateX(100%);
+            transition: transform .3s cubic-bezier(0.23, 1, 0.32, 1);
+            z-index: 80;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .chat-sidebar.open {
+            transform: none;
+        }
+
+        .chat-sidebar-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, .6);
+            opacity: 0;
+            visibility: hidden;
+            transition: .3s;
+            z-index: 75;
+        }
+
+        .chat-sidebar-overlay.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .sidebar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .sidebar-brand-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            overflow: hidden;
+            flex: none;
+        }
+
+        .sidebar-brand-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .sidebar-brand-text {
+            flex: 1;
+        }
+
+        .sidebar-brand-text strong {
+            font-size: 18px;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ff2d2d, #0044ff, #00ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .sidebar-brand-text small {
+            color: #777d8d;
+            font-size: 10px;
+            display: block;
+        }
+
+        .sidebar-close {
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            transition: .3s;
+            flex: none;
+        }
+
+        .sidebar-close:hover {
+            border-color: var(--red);
+            background: rgba(255, 0, 60, 0.1);
+        }
+
+        .sidebar-close svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .sidebar-search {
+            position: relative;
+            margin: 12px 0 8px;
+        }
+
+        .sidebar-search input {
+            width: 100%;
+            height: 40px;
+            padding: 0 14px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            color: var(--white);
+            font-size: 13px;
+        }
+
+        .sidebar-search input::placeholder {
+            color: #555a67;
+        }
+
+        .sidebar-search input:focus {
+            border-color: var(--blue);
+            outline: none;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.05);
+        }
+
+        .sidebar-new-chat {
+            width: 100%;
+            padding: 12px;
+            border-radius: 14px;
+            color: #fff;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ff2d2d, #cc0000);
+            border: none;
+            cursor: pointer;
+            transition: all .3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 14px;
+            margin: 8px 0;
+        }
+
+        .sidebar-new-chat:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 40px rgba(204, 0, 0, .2);
+        }
+
+        .sidebar-new-chat svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .sidebar-chat-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 6px 0;
+            margin-top: 4px;
+        }
+
+        .sidebar-chat-list::-webkit-scrollbar {
+            width: 3px;
+        }
+        .sidebar-chat-list::-webkit-scrollbar-thumb {
+            background: #2b2e39;
+            border-radius: 10px;
+        }
+
+        .sidebar-chat-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 8px;
+            border-radius: 12px;
+            width: 100%;
+            text-align: right;
+            color: #b6bac6;
+            transition: .15s;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            font-family: inherit;
+        }
+
+        .sidebar-chat-item:hover {
+            background: rgba(255, 255, 255, .04);
+        }
+
+        .sidebar-chat-item.active {
+            color: #fff;
+            background: rgba(255, 45, 45, .08);
+        }
+
+        .sidebar-chat-item .c-name {
+            flex: 1;
+            font-size: 13px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+
+        .sidebar-chat-item .c-preview {
+            font-size: 10px;
+            color: #777d8d;
+            display: block;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+
+        .sidebar-chat-item .c-del {
+            color: #777d8d;
+            padding: 4px 6px;
+            border-radius: 8px;
+            transition: .2s;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            font-size: 14px;
+        }
+
+        .sidebar-chat-item .c-del:hover {
+            background: rgba(255, 0, 60, 0.1);
+            color: var(--red);
+        }
+
+        .sidebar-footer {
+            border-top: 1px solid var(--glass-border);
+            padding-top: 12px;
+            margin-top: 4px;
+        }
+
+        .sidebar-footer .side-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 8px;
+            border-radius: 12px;
+            color: #b6bac6;
+            width: 100%;
+            transition: .15s;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            font-family: inherit;
+            font-size: 13px;
+        }
+
+        .sidebar-footer .side-link:hover {
+            background: rgba(255, 255, 255, .04);
+            color: var(--white);
+        }
+
+        .sidebar-footer .side-link svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .sidebar-creator {
+            color: #555a67;
+            font-size: 9px;
+            padding: 8px 4px 0;
+            text-align: center;
+        }
+
+        /* ===== مودال تنظیمات ===== */
+        .settings-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 300;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            background: rgba(0, 0, 0, .85);
+            backdrop-filter: blur(20px);
+            animation: fadeIn .3s ease;
+        }
+
+        .settings-modal.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .settings-card {
+            width: 100%;
+            max-width: 500px;
+            max-height: 90dvh;
+            overflow: auto;
+            background: linear-gradient(145deg, #151821, #0e1017);
+            border: 1px solid var(--glass-border);
+            border-radius: 28px;
+            padding: 24px;
+            animation: slideUp .3s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .settings-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--glass-border);
+            margin-bottom: 16px;
+        }
+
+        .settings-head h2 {
+            font-size: 20px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .settings-close {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .settings-close:hover {
+            border-color: var(--red);
+            background: rgba(255, 0, 60, 0.1);
+        }
+
+        .settings-close svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .setting-group {
+            padding: 14px 0;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .setting-group:last-child {
+            border-bottom: none;
+        }
+
+        .setting-group label {
+            display: block;
+            font-weight: 600;
+            font-size: 13px;
+            margin-bottom: 6px;
+            color: var(--white);
+        }
+
+        .setting-group p {
+            color: #777d8d;
+            font-size: 11px;
+            margin-bottom: 8px;
+        }
+
+        .setting-group select,
+        .setting-group input,
+        .setting-group textarea {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            background: var(--glass-bg);
+            color: var(--white);
+            font-size: 14px;
+            transition: .3s;
+            font-family: inherit;
+        }
+
+        .setting-group select:focus,
+        .setting-group input:focus,
+        .setting-group textarea:focus {
+            border-color: var(--blue);
+            outline: none;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.05);
+        }
+
+        .setting-group textarea {
+            min-height: 70px;
+            resize: vertical;
+        }
+
+        .setting-group select option {
+            background: #151821;
+            color: var(--white);
+        }
+
+        .range-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .range-row input {
+            flex: 1;
+            accent-color: var(--blue);
+        }
+
+        .range-value {
+            min-width: 36px;
+            color: var(--blue);
+            font-weight: bold;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        .settings-save {
+            width: 100%;
+            height: 48px;
+            border-radius: 16px;
+            border: none;
+            color: #fff;
+            font-weight: 700;
+            font-size: 16px;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            cursor: pointer;
+            transition: all .4s ease;
+            margin-top: 16px;
+            box-shadow: 0 0 40px rgba(0, 191, 255, 0.15);
+        }
+
+        .settings-save:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 60px rgba(0, 191, 255, 0.25);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-subtitle {
+                margin: 0 auto 36px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .ai-visual {
+                min-height: 400px;
+            }
+
+            .ai-core {
+                width: 280px;
+                height: 280px;
+            }
+
+            .ai-core-logo {
+                width: 100px;
+                height: 100px;
+            }
+
+            .ai-ring:nth-child(1) {
+                width: 350px;
+                height: 350px;
+                top: -35px;
+                left: -35px;
+            }
+            .ai-ring:nth-child(2) {
+                width: 420px;
+                height: 420px;
+                top: -70px;
+                left: -70px;
+            }
+            .ai-ring:nth-child(3) {
+                width: 490px;
+                height: 490px;
+                top: -105px;
+                left: -105px;
+            }
+
+            .ai-orbital {
+                width: 440px;
+                height: 440px;
+                top: -80px;
+                left: -80px;
+            }
+
+            .glass-header {
+                width: 96%;
+                padding: 10px 20px;
+            }
+
+            .header-nav {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .header-nav.open {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                right: 20px;
+                background: rgba(5, 5, 5, 0.95);
+                backdrop-filter: blur(20px);
+                padding: 20px 30px;
+                border-radius: 20px;
+                border: 1px solid var(--glass-border);
+                gap: 16px;
+                min-width: 180px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 120px 5% 40px;
+            }
+
+            .hero-title {
+                font-size: 2.4rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .hero-btn-primary,
+            .hero-btn-secondary {
+                padding: 14px 28px;
+                font-size: 0.9rem;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+
+            .ai-core {
+                width: 220px;
+                height: 220px;
+            }
+
+            .ai-core-logo {
+                width: 80px;
+                height: 80px;
+            }
+
+            .ai-ring:nth-child(1) {
+                width: 280px;
+                height: 280px;
+                top: -30px;
+                left: -30px;
+            }
+            .ai-ring:nth-child(2) {
+                width: 340px;
+                height: 340px;
+                top: -60px;
+                left: -60px;
+            }
+            .ai-ring:nth-child(3) {
+                width: 400px;
+                height: 400px;
+                top: -90px;
+                left: -90px;
+            }
+
+            .ai-orbital {
+                width: 360px;
+                height: 360px;
+                top: -70px;
+                left: -70px;
+            }
+
+            .ai-visual {
+                min-height: 320px;
+            }
+
+            .glass-header {
+                padding: 8px 16px;
+                top: 12px;
+                border-radius: 60px;
+            }
+
+            .header-logo-img {
+                width: 32px;
+                height: 32px;
+            }
+
+            .header-logo-text {
+                font-size: 1.2rem;
+            }
+
+            .btn-glass {
+                padding: 8px 16px;
+                font-size: 0.8rem;
+            }
+
+            .btn-primary {
+                padding: 8px 20px;
+                font-size: 0.8rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .feature-card {
+                padding: 28px 20px;
+            }
+
+            .features {
+                padding: 60px 5% 40px;
+            }
+
+            #cursor-dot,
+            #cursor-circle {
+                display: none !important;
+            }
+
+            body {
+                cursor: auto;
+            }
+
+            .footer-logo-img {
+                width: 32px;
+                height: 32px;
+            }
+
+            .footer-logo-text {
+                font-size: 1.4rem;
+            }
+
+            .chat-suggestion-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .chat-header {
+                padding: 10px 12px;
+                min-height: 60px;
+            }
+
+            .chat-logo {
+                width: 40px;
+                height: 40px;
+            }
+
+            .chat-title strong {
+                font-size: 15px;
+            }
+
+            .chat-icon-btn {
+                width: 36px;
+                height: 36px;
+            }
+
+            .chat-composer .c-btn.tools-btn {
+                display: none;
+            }
+            .chat-composer .c-btn.translate-btn {
+                display: grid;
+            }
+            .chat-composer .c-btn.menu-btn {
+                display: grid;
+            }
+
+            .settings-card {
+                padding: 16px;
+                border-radius: 20px;
+            }
+
+            .settings-head h2 {
+                font-size: 17px;
+            }
+
+            .chat-sidebar {
+                width: min(300px, 85vw);
+                padding: 12px;
+            }
+
+            .sidebar-brand-text strong {
+                font-size: 16px;
+            }
+        }
+
+        @media (min-width: 481px) {
+            .chat-composer .c-btn.translate-btn {
+                display: grid;
+            }
+            .chat-composer .c-btn.menu-btn {
+                display: none;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .ai-core {
+                width: 180px;
+                height: 180px;
+            }
+
+            .ai-core-logo {
+                width: 70px;
+                height: 70px;
+            }
+
+            .ai-ring:nth-child(1) {
+                width: 220px;
+                height: 220px;
+                top: -20px;
+                left: -20px;
+            }
+            .ai-ring:nth-child(2) {
+                width: 260px;
+                height: 260px;
+                top: -40px;
+                left: -40px;
+            }
+            .ai-ring:nth-child(3) {
+                width: 300px;
+                height: 300px;
+                top: -60px;
+                left: -60px;
+            }
+
+            .ai-orbital {
+                width: 280px;
+                height: 280px;
+                top: -50px;
+                left: -50px;
+            }
+
+            .ai-visual {
+                min-height: 260px;
+            }
+
+            .settings-card {
+                padding: 12px;
+                border-radius: 16px;
+            }
+        }
+
+        /* ============================================================
+                   بخش 3: استایل‌های فرم ورود/ثبت‌نام
+                   ============================================================ */
+        .auth-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 500;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(20px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .auth-overlay.active {
+            display: flex;
+        }
+
+        .auth-modal {
+            background: linear-gradient(145deg, #151821, #0e1017);
+            border: 1px solid var(--glass-border);
+            border-radius: 32px;
+            padding: 35px 30px;
+            max-width: 420px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            animation: slideUp 0.4s ease;
+        }
+
+        .auth-modal .auth-logo {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .auth-modal .auth-logo img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 0 40px rgba(0, 191, 255, 0.15);
+        }
+
+        .auth-modal .auth-logo h2 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-top: 10px;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .auth-modal .auth-logo p {
+            color: #777d8d;
+            font-size: 13px;
+        }
+
+        .auth-modal .auth-tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 4px;
+        }
+
+        .auth-modal .auth-tabs button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 12px;
+            background: transparent;
+            color: #777d8d;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .auth-modal .auth-tabs button.active {
+            background: rgba(0, 191, 255, 0.15);
+            color: var(--white);
+            box-shadow: 0 0 20px rgba(0, 191, 255, 0.05);
+        }
+
+        .auth-modal .auth-tabs button:hover {
+            color: var(--white);
+        }
+
+        .auth-modal .auth-form {
+            display: none;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .auth-modal .auth-form.active {
+            display: flex;
+        }
+
+        .auth-modal .auth-form label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #b6bac6;
+        }
+
+        .auth-modal .auth-form input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--white);
+            font-size: 14px;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .auth-modal .auth-form input:focus {
+            border-color: var(--blue);
+            outline: none;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.05);
+        }
+
+        .auth-modal .auth-form input::placeholder {
+            color: #555a67;
+        }
+
+        .auth-modal .auth-form .auth-btn {
+            padding: 14px;
+            border: none;
+            border-radius: 16px;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 4px;
+        }
+
+        .auth-modal .auth-form .auth-btn-primary {
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            color: var(--white);
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.15);
+        }
+
+        .auth-modal .auth-form .auth-btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 50px rgba(0, 191, 255, 0.25);
+        }
+
+        .auth-modal .auth-form .auth-btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .auth-modal .auth-divider {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: #555a67;
+            font-size: 12px;
+            margin: 4px 0;
+        }
+
+        .auth-modal .auth-divider::before,
+        .auth-modal .auth-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--glass-border);
+        }
+
+        .auth-modal .auth-google-btn {
+            padding: 12px;
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.03);
+            color: var(--white);
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-family: inherit;
+        }
+
+        .auth-modal .auth-google-btn:hover {
+            background: rgba(255, 255, 255, 0.06);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .auth-modal .auth-google-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .auth-modal .auth-error {
+            color: var(--red);
+            font-size: 13px;
+            text-align: center;
+            min-height: 20px;
+            padding: 4px 0;
+        }
+
+        .auth-modal .auth-success {
+            color: #00cc66;
+            font-size: 13px;
+            text-align: center;
+            min-height: 20px;
+            padding: 4px 0;
+        }
+
+        .auth-modal .auth-close {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+            background: rgba(255, 255, 255, 0.04);
+            color: #777d8d;
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .auth-modal .auth-close:hover {
+            border-color: var(--red);
+            background: rgba(255, 0, 60, 0.1);
+            color: var(--white);
+        }
+
+        .auth-modal .auth-close svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .auth-modal {
+            position: relative;
+        }
+
+        /* ===== وضعیت کاربر در هدر ===== */
+        .user-status {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #b6bac6;
+            font-size: 13px;
+        }
+
+        .user-status .user-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid rgba(0, 191, 255, 0.2);
+        }
+
+        .user-status .user-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .user-status .user-name {
+            max-width: 100px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .user-status .logout-btn {
+            background: none;
+            border: none;
+            color: #777d8d;
+            cursor: pointer;
+            font-size: 12px;
+            padding: 4px 8px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .user-status .logout-btn:hover {
+            color: var(--red);
+            background: rgba(255, 0, 60, 0.08);
+        }
+
+        /* ===== مودال انتخاب ایمیل گوگل ===== */
+        .google-email-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 600;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(20px);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .google-email-modal.active {
+            display: flex;
+        }
+
+        .google-email-modal .gem-content {
+            background: linear-gradient(145deg, #151821, #0e1017);
+            border: 1px solid var(--glass-border);
+            border-radius: 32px;
+            padding: 30px;
+            max-width: 400px;
+            width: 100%;
+            animation: slideUp 0.4s ease;
+            position: relative;
+        }
+
+        .google-email-modal .gem-content h3 {
+            text-align: center;
+            font-size: 20px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .google-email-modal .gem-content .gem-close {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+            background: transparent;
+            color: #777d8d;
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .google-email-modal .gem-content .gem-close:hover {
+            border-color: var(--red);
+            color: var(--white);
+        }
+
+        .google-email-modal .gem-content .gem-close svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .google-email-modal .gem-content .gem-input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--white);
+            font-size: 14px;
+            margin-bottom: 16px;
+            font-family: inherit;
+        }
+
+        .google-email-modal .gem-content .gem-input:focus {
+            border-color: var(--blue);
+            outline: none;
+            box-shadow: 0 0 30px rgba(0, 191, 255, 0.05);
+        }
+
+        .google-email-modal .gem-content .gem-btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--blue), var(--purple));
+            color: var(--white);
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .google-email-modal .gem-content .gem-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 40px rgba(0, 191, 255, 0.2);
+        }
+
+        .google-email-modal .gem-content .gem-error {
+            color: var(--red);
+            font-size: 13px;
+            text-align: center;
+            min-height: 20px;
+            padding: 4px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== CUSTOM CURSOR ===== -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-circle"></div>
+
+    <!-- ===== ANIMATED BACKGROUND ===== -->
+    <div id="bg-canvas">
+        <div class="bg-blob"></div>
+        <div class="bg-blob"></div>
+        <div class="bg-blob"></div>
+        <div class="bg-grid"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="bg-particle"></div>
+        <div class="neural-lines">
+            <div class="neural-line"></div>
+            <div class="neural-line"></div>
+            <div class="neural-line"></div>
+            <div class="neural-line"></div>
+        </div>
+        <div class="glow-circle"></div>
+        <div class="glow-circle"></div>
+        <div class="glow-circle"></div>
+    </div>
+
+    <!-- ===== MAIN WRAPPER ===== -->
+    <div class="main-wrapper">
+
+        <!-- ===== HEADER ===== -->
+        <header class="glass-header" id="header">
+            <div class="header-logo">
+                <div class="header-logo-img">
+                    <img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو بردیا" />
+                </div>
+                <span class="header-logo-text">BARDIA</span>
+            </div>
+            <nav class="header-nav" id="nav">
+                <a href="#features">ویژگی‌ها</a>
+                <a href="#about">درباره</a>
+                <a href="#" onclick="openAuthModal()">ورود</a>
+                <a href="#" class="btn-primary" onclick="openAuthModal()"><span>شروع کنید</span></a>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </header>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">⚡ AI نسلی جدید</div>
+                    <h1 class="hero-title">
+                        آینده هوش<br>
+                        <span class="gradient-text">مصنوعی</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        بردیا یک دستیار هوشمند فوق‌پیشرفته است که با قدرت پردازش زبان طبیعی،
+                        تولید تصویر، تحلیل داده و کدنویسی، تجربه‌ای بی‌نظیر را برای شما رقم می‌زند.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="hero-btn-primary" onclick="openAuthModal()"><span>شروع گفتگو</span></button>
+                        <button class="hero-btn-secondary" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">بیشتر بدانید</button>
+                    </div>
+                </div>
+                <div class="ai-visual">
+                    <div class="ai-core">
+                        <div class="ai-ring"></div>
+                        <div class="ai-ring"></div>
+                        <div class="ai-ring"></div>
+                        <div class="ai-orbital"></div>
+                        <div class="ai-dot"></div>
+                        <div class="ai-dot"></div>
+                        <div class="ai-dot"></div>
+                        <div class="ai-dot"></div>
+                        <div class="ai-hex"></div>
+                        <div class="ai-hex"></div>
+                        <div class="ai-glow"></div>
+                        <div class="ai-glow"></div>
+                        <div class="ai-core-logo">
+                            <img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو بردیا" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEATURES ===== -->
+        <section class="features" id="features">
+            <div class="features-header reveal">
+                <h2>قابلیت‌های <span class="gradient-text">بردیا</span></h2>
+                <p>همه ابزارهایی که برای پیشرفت نیاز دارید، در یک پلتفرم هوشمند</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal" style="--i:1">
+                    <div class="feature-icon">⚡</div>
+                    <h3>فوق‌سریع</h3>
+                    <p>پاسخ‌های آنی با دقت بالا و پردازش همزمان چندین درخواست</p>
+                </div>
+                <div class="feature-card reveal" style="--i:2">
+                    <div class="feature-icon">🧠</div>
+                    <h3>استدلال هوشمند</h3>
+                    <p>درک عمیق مفاهیم و ارائه راه‌حل‌های خلاقانه برای مسائل پیچیده</p>
+                </div>
+                <div class="feature-card reveal" style="--i:3">
+                    <div class="feature-icon">🎨</div>
+                    <h3>تولید تصویر</h3>
+                    <p>خلق تصاویر حرفه‌ای با کیفیت بالا از توضیحات متنی شما</p>
+                </div>
+                <div class="feature-card reveal" style="--i:4">
+                    <div class="feature-icon">🎤</div>
+                    <h3>دستیار صوتی</h3>
+                    <p>گفتگوی طبیعی با بردیا از طریق فرمان‌های صوتی</p>
+                </div>
+                <div class="feature-card reveal" style="--i:5">
+                    <div class="feature-icon">💻</div>
+                    <h3>یار کدنویسی</h3>
+                    <p>تولید، بازنویسی و دیباگ کد در بیش از ۵۰ زبان برنامه‌نویسی</p>
+                </div>
+                <div class="feature-card reveal" style="--i:6">
+                    <div class="feature-icon">🔍</div>
+                    <h3>جستجوی عمیق</h3>
+                    <p>تحلیل و استخراج اطلاعات از هزاران منبع در کسری از ثانیه</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer" id="about">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="footer-logo-img">
+                        <img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو بردیا" />
+                    </div>
+                    <span class="footer-logo-text">BARDIA</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="GitHub">🐙</a>
+                    <a href="#" aria-label="LinkedIn">🔗</a>
+                    <a href="#" aria-label="YouTube">▶️</a>
+                </div>
+                <p class="footer-copy">© 2026 BARDIA AI · ساخته شده با ❤️ توسط محمد حسین زمانی</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ============================================================
+    بخش 2: صفحه چت بات (با سایدبار و تنظیمات کامل)
+    ============================================================ -->
+
+    <!-- چت بات -->
+    <div id="chatApp">
+        <div class="chat-container">
+
+            <!-- هدر چت -->
+            <header class="chat-header">
+                <div class="chat-header-left">
+                    <div class="chat-logo" onclick="toggleChatSidebar()">
+                        <img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو بردیا" />
+                    </div>
+                    <div class="chat-title">
+                        <strong id="chatTitle">گفتگوی جدید</strong>
+                        <small id="chatStatus">آماده گفتگو</small>
+                    </div>
+                </div>
+                <div class="chat-header-right">
+                    <!-- دکمه ساخت تصویر - موبایل فرندلی -->
+                    <button class="chat-icon-btn image-btn-header" id="imagePageBtn" title="ساخت تصویر">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="8.5" r="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M21 15l-5-5-5 5-4-4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                        <span class="image-btn-text">ساخت</span>
+                    </button>
+                    <button class="chat-icon-btn menu-btn-header" id="menuBtnChat" title="گفتگوها" onclick="toggleChatSidebar()">
+                        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                    <button class="chat-icon-btn settings-btn" id="settingsToggleBtn" title="تنظیمات">
+                        <svg viewBox="0 0 24 24"><path d="M12 3.5v2m0 13v2M4.64 6.64l1.42 1.42m11.88 11.88 1.42 1.42M3.5 12h2m13 0h2M4.64 17.36l1.42-1.42m11.88-11.88 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                    </button>
+                    <button class="chat-icon-btn" id="renameBtn" title="تغییر نام">
+                        <svg viewBox="0 0 24 24"><path d="m5 17.5 1.2-4.2L15.8 3.7a2 2 0 0 1 2.8 2.8l-9.6 9.6L5 17.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M13.8 5.7 16.6 8.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                    </button>
+                    <button class="chat-icon-btn" id="clearBtn" title="پاک کردن پیام‌ها">
+                        <svg viewBox="0 0 24 24"><path d="M5 7h14m-9-3h4m-7 3 1 13h8l1-13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </div>
+            </header>
+
+            <!-- پیام‌ها -->
+            <div class="chat-messages" id="msgContainer">
+                <div id="msgList"></div>
+            </div>
+
+            <!-- کامپوزر -->
+            <div class="chat-composer-wrap">
+                <div class="chat-composer">
+                    <button class="c-btn menu-btn" id="composerMenuBtn" title="گفتگوها" onclick="toggleChatSidebar()">
+                        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                    <button class="c-btn tools-btn" id="toolsBtn" title="ابزارها">
+                        <svg viewBox="0 0 24 24"><path d="m14 5 5 5-9 9H5v-5l9-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m12 7 5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                    </button>
+                    <button class="c-btn translate-btn" id="translateBtn" title="ترجمه">
+                        <svg viewBox="0 0 24 24"><path d="M5 8h10M12 4v4M8 4v8M4 12h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M17 12l-3 6 3-6zm-2 4l2 4 2-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M21 12v10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                    </button>
+                    <textarea id="msgInput" rows="1" placeholder="پیامت را بنویس..."></textarea>
+                    <button class="send-btn" id="sendBtn" disabled>
+                        <svg viewBox="0 0 24 24"><path d="m4 4 16 8-16 8 3-8-3-8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 12h13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    </button>
+                </div>
+                <div class="chat-composer-footer">Shift+Enter برای ارسال</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== سایدبار چت ===== -->
+    <div class="chat-sidebar-overlay" id="chatSidebarOverlay" onclick="toggleChatSidebar()"></div>
+    <aside class="chat-sidebar" id="chatSidebar">
+        <div class="sidebar-brand">
+            <div class="sidebar-brand-img">
+                <img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو بردیا" />
+            </div>
+            <div class="sidebar-brand-text">
+                <strong>بردیا</strong>
+                <small>دستیار هوشمند</small>
+            </div>
+            <button class="sidebar-close" onclick="toggleChatSidebar()">
+                <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+        </div>
+        <div class="sidebar-search">
+            <input id="chatSearch" type="search" placeholder="جست‌وجوی گفتگوها">
+        </div>
+        <button class="sidebar-new-chat" id="newChatBtn">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            گفتگوی جدید
+        </button>
+        <div class="sidebar-chat-list" id="chatList"></div>
+        <div class="sidebar-footer">
+            <button class="side-link" id="settingsSideBtn">
+                <svg viewBox="0 0 24 24"><path d="M12 3.5v2m0 13v2M4.64 6.64l1.42 1.42m11.88 11.88 1.42 1.42M3.5 12h2m13 0h2M4.64 17.36l1.42-1.42m11.88-11.88 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                تنظیمات
+            </button>
+            <button class="side-link" id="aboutSideBtn">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5m0-8v.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                درباره بردیا
+            </button>
+            <div class="sidebar-creator">محمد حسین زمانی</div>
+        </div>
+    </aside>
+
+    <!-- ===== مودال تنظیمات ===== -->
+    <div class="settings-modal" id="settingsModal">
+        <div class="settings-card">
+            <div class="settings-head">
+                <h2>⚙️ تنظیمات بردیا</h2>
+                <button class="settings-close" id="settingsCloseBtn">
+                    <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="setting-group">
+                    <label>🌓 ظاهر</label>
+                    <select id="themeSetting">
+                        <option value="dark">تیره</option>
+                        <option value="light">روشن</option>
+                    </select>
+                </div>
+                <div class="setting-group">
+                    <label>🎭 شخصیت</label>
+                    <select id="styleSetting">
+                        <option>دوستانه و صمیمی</option>
+                        <option>حرفه‌ای</option>
+                        <option>رسمی</option>
+                        <option>خلاق</option>
+                    </select>
+                </div>
+                <div class="setting-group">
+                    <label>📏 اندازه فونت</label>
+                    <div class="range-row">
+                        <input type="range" id="fontSizeSetting" min="13" max="20" value="15">
+                        <span class="range-value" id="fontSizeVal">15</span>
+                    </div>
+                </div>
+                <div class="setting-group">
+                    <label>🧠 حافظه گفتگو</label>
+                    <select id="memorySetting">
+                        <option value="20">20 پیام</option>
+                        <option value="50">50</option>
+                        <option value="100">100</option>
+                        <option value="0">نامحدود</option>
+                    </select>
+                </div>
+                <div class="setting-group">
+                    <label>📝 دستور شخصی</label>
+                    <textarea id="customInstruction" placeholder="دستور دلخواه خود را وارد کنید..."></textarea>
+                    <p style="font-size:10px;color:#555a67;margin-top:6px;">این دستور به بردیا اضافه می‌شود تا پاسخ‌ها مطابق سلیقه شما باشد.</p>
+                </div>
+                <button class="settings-save" id="saveSettings">💾 ذخیره تنظیمات</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TOAST ===== -->
+    <div class="chat-toast" id="toast"></div>
+
+    <!-- ============================================================
+    بخش 3: مودال ورود/ثبت‌نام
+    ============================================================ -->
+    <div class="auth-overlay" id="authOverlay">
+        <div class="auth-modal">
+            <button class="auth-close" id="authCloseBtn">
+                <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+
+            <div class="auth-logo">
+                <img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو بردیا" />
+                <h2>بردیا</h2>
+                <p>به هوش مصنوعی آینده خوش آمدید</p>
+            </div>
+
+            <div class="auth-tabs">
+                <button class="active" data-tab="login">ورود</button>
+                <button data-tab="register">ثبت‌نام</button>
+            </div>
+
+            <!-- فرم ورود -->
+            <form class="auth-form active" id="loginForm">
+                <label>ایمیل</label>
+                <input type="email" id="loginEmail" placeholder="example@email.com" required />
+                <label>رمز عبور</label>
+                <input type="password" id="loginPassword" placeholder="رمز عبور خود را وارد کنید" required />
+                <div class="auth-error" id="loginError"></div>
+                <button class="auth-btn auth-btn-primary" type="submit">ورود</button>
+                <div class="auth-divider">یا</div>
+                <button type="button" class="auth-google-btn" id="googleLoginBtn">
+                    <svg viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                    ورود با گوگل
+                </button>
+            </form>
+
+            <!-- فرم ثبت‌نام -->
+            <form class="auth-form" id="registerForm">
+                <label>نام کامل</label>
+                <input type="text" id="registerName" placeholder="نام و نام خانوادگی" required />
+                <label>ایمیل</label>
+                <input type="email" id="registerEmail" placeholder="example@email.com" required />
+                <label>رمز عبور</label>
+                <input type="password" id="registerPassword" placeholder="حداقل ۶ کاراکتر" required minlength="6" />
+                <label>تکرار رمز عبور</label>
+                <input type="password" id="registerPasswordConfirm" placeholder="تکرار رمز عبور" required />
+                <div class="auth-error" id="registerError"></div>
+                <div class="auth-success" id="registerSuccess"></div>
+                <button class="auth-btn auth-btn-primary" type="submit">ثبت‌نام</button>
+                <div class="auth-divider">یا</div>
+                <button type="button" class="auth-google-btn" id="googleRegisterBtn">
+                    <svg viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                    ثبت‌نام با گوگل
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== مودال انتخاب ایمیل گوگل ===== -->
+    <div class="google-email-modal" id="googleEmailModal">
+        <div class="gem-content">
+            <button class="gem-close" id="gemCloseBtn">
+                <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <h3>🔑 ورود با گوگل</h3>
+            <p style="color:#777d8d;text-align:center;font-size:13px;margin-bottom:16px;">ایمیل خود را وارد کنید</p>
+            <input type="email" class="gem-input" id="googleEmailInput" placeholder="example@gmail.com" />
+            <div class="gem-error" id="gemError"></div>
+            <button class="gem-btn" id="gemConfirmBtn">ادامه</button>
+        </div>
+    </div>
+
+    <!-- ============================================================
+    JAVASCRIPT
+    ============================================================ -->
+
+    <script>
+        "use strict";
+
+        // ===== CUSTOM CURSOR =====
+        const dot = document.getElementById('cursor-dot');
+        const circle = document.getElementById('cursor-circle');
+        let mouseX = 0,
+            mouseY = 0;
+        let circleX = 0,
+            circleY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            if (dot) {
+                dot.style.left = mouseX + 'px';
+                dot.style.top = mouseY + 'px';
+            }
+        });
+
+        function animateCursor() {
+            circleX += (mouseX - circleX) * 0.08;
+            circleY += (mouseY - circleY) * 0.08;
+            if (circle) {
+                circle.style.left = circleX + 'px';
+                circle.style.top = circleY + 'px';
+            }
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        // ===== HEADER SCROLL =====
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (header) {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            }
+        });
+
+        // ===== HAMBURGER MENU =====
+        const hamburger = document.getElementById('hamburger');
+        const nav = document.getElementById('nav');
+
+        if (hamburger && nav) {
+            hamburger.addEventListener('click', () => {
+                nav.classList.toggle('open');
+            });
+
+            nav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    nav.classList.remove('open');
+                });
+            });
+        }
+
+        // ===== SCROLL REVEAL =====
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 80);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ===== FEATURE CARD MOUSE TRACKING =====
+        document.querySelectorAll('.feature-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = ((e.clientX - rect.left) / rect.width) * 100;
+                const y = ((e.clientY - rect.top) / rect.height) * 100;
+                card.style.setProperty('--mouse-x', x + '%');
+                card.style.setProperty('--mouse-y', y + '%');
+            });
+        });
+
+        // ============================================================
+        // سیستم احراز هویت (ورود/ثبت‌نام)
+        // ============================================================
+
+        const API_INSERT_URL = 'https://shield.litebase.ir/insert_WKgqXYP3rT.php';
+        const API_KEY = '7698523134';
+        const API_SECRET = '109';
+
+        // ===== وضعیت کاربر =====
+        let currentUser = null;
+
+        // ===== بارگذاری وضعیت کاربر از localStorage =====
+        function loadUser() {
+            try {
+                const saved = localStorage.getItem('bardia_user');
+                if (saved) {
+                    currentUser = JSON.parse(saved);
+                    updateUIForUser();
+                }
+            } catch (e) {}
+        }
+
+        // ===== ذخیره وضعیت کاربر =====
+        function saveUser(user) {
+            currentUser = user;
+            try {
+                localStorage.setItem('bardia_user', JSON.stringify(user));
+            } catch (e) {}
+            updateUIForUser();
+        }
+
+        // ===== خروج از حساب =====
+        function logoutUser() {
+            currentUser = null;
+            try {
+                localStorage.removeItem('bardia_user');
+            } catch (e) {}
+            updateUIForUser();
+            showToast('✅ با موفقیت خارج شدید');
+        }
+
+        // ===== به‌روزرسانی UI بر اساس وضعیت کاربر =====
+        function updateUIForUser() {
+            const nav = document.getElementById('nav');
+            if (!nav) return;
+
+            // حذف وضعیت قبلی
+            const oldStatus = nav.querySelector('.user-status');
+            if (oldStatus) oldStatus.remove();
+
+            if (currentUser) {
+                // نمایش اطلاعات کاربر در هدر
+                const statusDiv = document.createElement('div');
+                statusDiv.className = 'user-status';
+                statusDiv.innerHTML = `
+                            <div class="user-avatar">
+                                <img src="${currentUser.fhoto || 'https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png'}" alt="آواتار" />
+                            </div>
+                            <span class="user-name">${currentUser.name || 'کاربر'}</span>
+                            <button class="logout-btn" onclick="logoutUser()">خروج</button>
+                        `;
+                // قرار دادن قبل از دکمه شروع
+                const startBtn = nav.querySelector('.btn-primary');
+                if (startBtn) {
+                    nav.insertBefore(statusDiv, startBtn);
+                } else {
+                    nav.appendChild(statusDiv);
+                }
+
+                // تغییر دکمه‌های ورود به چت
+                const loginLinks = nav.querySelectorAll('a[onclick*="openAuthModal"]');
+                loginLinks.forEach(link => {
+                    link.setAttribute('onclick', 'openChat()');
+                    link.textContent = 'چت';
+                });
+                const startBtn2 = nav.querySelector('.btn-primary span');
+                if (startBtn2) startBtn2.textContent = 'رفتن به چت';
+            } else {
+                // برگشت به حالت پیش‌فرض
+                const loginLinks = nav.querySelectorAll('a[onclick*="openChat"]');
+                loginLinks.forEach(link => {
+                    link.setAttribute('onclick', 'openAuthModal()');
+                    link.textContent = 'ورود';
+                });
+                const startBtn2 = nav.querySelector('.btn-primary span');
+                if (startBtn2) startBtn2.textContent = 'شروع کنید';
+            }
+        }
+
+        // ===== ارسال داده به API با مقدار null برای فیلدهای استفاده نشده =====
+        async function sendToAPI(action, data) {
+            // ساخت payload با مقدار null برای همه فیلدها
+            let payload = {
+                api: API_KEY,
+                password: API_SECRET,
+                emale: null,
+                name: null,
+                fhoto: null,
+                message: null,
+                translate: null
+            };
+
+            // پر کردن فیلدهای مربوط به عملیات
+            switch (action) {
+                case 'register':
+                case 'login':
+                    payload.emale = data.emale || null;
+                    payload.name = data.name || null;
+                    payload.fhoto = data.fhoto || null;
+                    payload.message = data.message || null;
+                    payload.translate = data.translate || null;
+                    break;
+                case 'photo':
+                    payload.emale = data.emale || null;
+                    payload.name = data.name || null;
+                    payload.fhoto = '1';
+                    payload.message = data.message || null;
+                    payload.translate = data.translate || null;
+                    break;
+                case 'message':
+                    payload.emale = data.emale || null;
+                    payload.name = data.name || null;
+                    payload.fhoto = data.fhoto || null;
+                    payload.message = data.message || null;
+                    payload.translate = data.translate || null;
+                    break;
+                case 'translate':
+                    payload.emale = data.emale || null;
+                    payload.name = data.name || null;
+                    payload.fhoto = data.fhoto || null;
+                    payload.message = data.message || null;
+                    payload.translate = '1';
+                    break;
+                case 'google':
+                    payload.emale = data.emale || null;
+                    payload.name = data.name || null;
+                    payload.fhoto = data.fhoto || null;
+                    payload.message = data.message || null;
+                    payload.translate = data.translate || null;
+                    break;
+                default:
+                    // عملیات نامشخص - همه null
+                    break;
+            }
+
+            try {
+                const response = await fetch(API_INSERT_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+                return result;
+            } catch (error) {
+                console.error('API Error:', error);
+                return { success: false, error: error.message };
+            }
+        }
+
+        // ===== باز کردن مودال =====
+        function openAuthModal() {
+            if (currentUser) {
+                openChat();
+                return;
+            }
+            const overlay = document.getElementById('authOverlay');
+            if (overlay) {
+                overlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                // پاک کردن خطاها
+                document.getElementById('loginError').textContent = '';
+                document.getElementById('registerError').textContent = '';
+                document.getElementById('registerSuccess').textContent = '';
+            }
+        }
+
+        // ===== بستن مودال =====
+        function closeAuthModal() {
+            const overlay = document.getElementById('authOverlay');
+            if (overlay) {
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // ===== تغییر تب =====
+        document.querySelectorAll('.auth-tabs button').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.auth-tabs button').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                const target = this.dataset.tab;
+                document.querySelectorAll('.auth-form').forEach(form => form.classList.remove('active'));
+                document.getElementById(target + 'Form').classList.add('active');
+                // پاک کردن خطاها
+                document.getElementById('loginError').textContent = '';
+                document.getElementById('registerError').textContent = '';
+                document.getElementById('registerSuccess').textContent = '';
+            });
+        });
+
+        // ===== بستن با دکمه =====
+        document.getElementById('authCloseBtn').addEventListener('click', closeAuthModal);
+
+        // ===== بستن با کلیک روی پس‌زمینه =====
+        document.getElementById('authOverlay').addEventListener('click', function(e) {
+            if (e.target === this) closeAuthModal();
+        });
+
+        // ===== بستن با Esc =====
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeAuthModal();
+                closeChatSidebar();
+                if (settingsModal) settingsModal.classList.remove('active');
+                closeGoogleEmailModal();
+            }
+        });
+
+        // ============================================================
+        // مودال انتخاب ایمیل گوگل
+        // ============================================================
+        function openGoogleEmailModal() {
+            document.getElementById('googleEmailModal').classList.add('active');
+            document.getElementById('gemError').textContent = '';
+            document.getElementById('googleEmailInput').value = '';
+            document.getElementById('googleEmailInput').focus();
+        }
+
+        function closeGoogleEmailModal() {
+            document.getElementById('googleEmailModal').classList.remove('active');
+        }
+
+        document.getElementById('gemCloseBtn').addEventListener('click', closeGoogleEmailModal);
+        document.getElementById('googleEmailModal').addEventListener('click', function(e) {
+            if (e.target === this) closeGoogleEmailModal();
+        });
+
+        document.getElementById('gemConfirmBtn').addEventListener('click', function() {
+            const email = document.getElementById('googleEmailInput').value.trim();
+            const errorEl = document.getElementById('gemError');
+
+            if (!email || !email.includes('@')) {
+                errorEl.textContent = 'لطفاً یک ایمیل معتبر وارد کنید';
+                return;
+            }
+
+            errorEl.textContent = '';
+
+            const userData = {
+                name: 'کاربر گوگل',
+                email: email,
+                fhoto: 'https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png'
+            };
+
+            saveUser(userData);
+
+            // ارسال با action=google
+            sendToAPI('google', {
+                emale: email,
+                name: userData.name,
+                fhoto: userData.fhoto,
+                message: 'ورود با گوگل',
+                translate: 'فارسی'
+            });
+
+            closeGoogleEmailModal();
+            closeAuthModal();
+            openChat();
+            showToast('✅ با گوگل وارد شدید');
+        });
+
+        document.getElementById('googleEmailInput').addEventListener('keydown', function(e) {
+            if (e.key === 'Enter') {
+                document.getElementById('gemConfirmBtn').click();
+            }
+        });
+
+        // ============================================================
+        // فرم ثبت‌نام
+        // ============================================================
+        document.getElementById('registerForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('registerName').value.trim();
+            const email = document.getElementById('registerEmail').value.trim();
+            const password = document.getElementById('registerPassword').value;
+            const passwordConfirm = document.getElementById('registerPasswordConfirm').value;
+            const errorEl = document.getElementById('registerError');
+            const successEl = document.getElementById('registerSuccess');
+
+            errorEl.textContent = '';
+            successEl.textContent = '';
+
+            if (!name || name.length < 2) {
+                errorEl.textContent = 'نام کامل را به درستی وارد کنید';
+                return;
+            }
+            if (!email || !email.includes('@')) {
+                errorEl.textContent = 'ایمیل معتبر وارد کنید';
+                return;
+            }
+            if (password.length < 6) {
+                errorEl.textContent = 'رمز عبور باید حداقل ۶ کاراکتر باشد';
+                return;
+            }
+            if (password !== passwordConfirm) {
+                errorEl.textContent = 'رمز عبور با تکرار آن مطابقت ندارد';
+                return;
+            }
+
+            const btn = this.querySelector('button[type="submit"]');
+            btn.disabled = true;
+            btn.textContent = 'در حال ثبت‌نام...';
+
+            try {
+                const result = await sendToAPI('register', {
+                    emale: email,
+                    name: name,
+                    fhoto: 'https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png',
+                    message: 'ثبت‌نام از طریق وب‌سایت بردیا',
+                    translate: 'فارسی'
+                });
+
+                if (result.success !== false) {
+                    successEl.textContent = '✅ ثبت‌نام با موفقیت انجام شد!';
+                    const userData = {
+                        name: name,
+                        email: email,
+                        fhoto: 'https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png'
+                    };
+                    saveUser(userData);
+                    setTimeout(() => {
+                        closeAuthModal();
+                        openChat();
+                    }, 1000);
+                } else {
+                    errorEl.textContent = '❌ خطا در ثبت‌نام: ' + (result.message || 'خطای ناشناخته');
+                }
+            } catch (err) {
+                errorEl.textContent = '❌ خطا در ارتباط با سرور: ' + err.message;
+            }
+
+            btn.disabled = false;
+            btn.textContent = 'ثبت‌نام';
+        });
+
+        // ============================================================
+        // فرم ورود
+        // ============================================================
+        document.getElementById('loginForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const email = document.getElementById('loginEmail').value.trim();
+            const password = document.getElementById('loginPassword').value;
+            const errorEl = document.getElementById('loginError');
+
+            errorEl.textContent = '';
+
+            if (!email || !email.includes('@')) {
+                errorEl.textContent = 'ایمیل معتبر وارد کنید';
+                return;
+            }
+            if (!password || password.length < 6) {
+                errorEl.textContent = 'رمز عبور را به درستی وارد کنید';
+                return;
+            }
+
+            const btn = this.querySelector('button[type="submit"]');
+            btn.disabled = true;
+            btn.textContent = 'در حال ورود...';
+
+            try {
+                const userData = {
+                    name: 'کاربر ' + email.split('@')[0],
+                    email: email,
+                    fhoto: 'https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png'
+                };
+                saveUser(userData);
+
+                await sendToAPI('login', {
+                    emale: email,
+                    name: userData.name,
+                    fhoto: userData.fhoto,
+                    message: 'ورود به بردیا',
+                    translate: 'فارسی'
+                });
+
+                closeAuthModal();
+                openChat();
+            } catch (err) {
+                errorEl.textContent = '❌ خطا در ورود: ' + err.message;
+            }
+
+            btn.disabled = false;
+            btn.textContent = 'ورود';
+        });
+
+        // ============================================================
+        // دکمه‌های ورود با گوگل - باز کردن مودال انتخاب ایمیل
+        // ============================================================
+        document.getElementById('googleLoginBtn').addEventListener('click', function() {
+            closeAuthModal();
+            setTimeout(openGoogleEmailModal, 300);
+        });
+
+        document.getElementById('googleRegisterBtn').addEventListener('click', function() {
+            closeAuthModal();
+            setTimeout(openGoogleEmailModal, 300);
+        });
+
+        // ============================================================
+        // بخش چت بات
+        // ============================================================
+
+        // ===== OPEN / CLOSE CHAT =====
+        function openChat() {
+            if (!currentUser) {
+                openAuthModal();
+                return;
+            }
+            const chatApp = document.getElementById('chatApp');
+            if (chatApp) {
+                chatApp.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                renderMessages();
+                renderChatList();
+            }
+        }
+
+        function closeChat() {
+            const chatApp = document.getElementById('chatApp');
+            if (chatApp) {
+                chatApp.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // ===== سایدبار چت =====
+        function toggleChatSidebar() {
+            const sidebar = document.getElementById('chatSidebar');
+            const overlay = document.getElementById('chatSidebarOverlay');
+            if (sidebar) {
+                sidebar.classList.toggle('open');
+                if (overlay) overlay.classList.toggle('show');
+            }
+        }
+
+        function closeChatSidebar() {
+            const sidebar = document.getElementById('chatSidebar');
+            const overlay = document.getElementById('chatSidebarOverlay');
+            if (sidebar) sidebar.classList.remove('open');
+            if (overlay) overlay.classList.remove('show');
+        }
+
+        // ===== تنظیمات مودال =====
+        const settingsToggleBtn = document.getElementById('settingsToggleBtn');
+        const settingsModal = document.getElementById('settingsModal');
+        const settingsCloseBtn = document.getElementById('settingsCloseBtn');
+
+        if (settingsToggleBtn) {
+            settingsToggleBtn.addEventListener('click', () => {
+                settingsModal.classList.toggle('active');
+                applySettingsToForm();
+            });
+        }
+
+        if (settingsCloseBtn) {
+            settingsCloseBtn.addEventListener('click', () => {
+                settingsModal.classList.remove('active');
+            });
+        }
+
+        if (settingsModal) {
+            settingsModal.addEventListener('click', (e) => {
+                if (e.target === settingsModal) {
+                    settingsModal.classList.remove('active');
+                }
+            });
+        }
+
+        // دکمه تنظیمات در سایدبار
+        const settingsSideBtn = document.getElementById('settingsSideBtn');
+        if (settingsSideBtn) {
+            settingsSideBtn.addEventListener('click', () => {
+                closeChatSidebar();
+                settingsModal.classList.add('active');
+                applySettingsToForm();
+            });
+        }
+
+        // دکمه درباره در سایدبار
+        const aboutSideBtn = document.getElementById('aboutSideBtn');
+        if (aboutSideBtn) {
+            aboutSideBtn.addEventListener('click', () => {
+                closeChatSidebar();
+                showToast('🤖 بردیا · ساخته شده توسط محمد حسین زمانی');
+            });
+        }
+
+        // ===== دکمه ساخت تصویر =====
+        const imagePageBtn = document.getElementById('imagePageBtn');
+        if (imagePageBtn) {
+            imagePageBtn.addEventListener('click', function() {
+                if (currentUser) {
+                    sendToAPI('photo', {
+                        emale: currentUser.email || '',
+                        name: currentUser.name || '',
+                        message: 'درخواست ساخت تصویر',
+                        translate: 'فارسی'
+                    });
+                }
+                window.location.href = 'https://eitaaman.ir.litesite.ir/index2.html';
+            });
+        }
+
+        // ============================================================
+        // کد چت بات (با سایدبار و تنظیمات کامل)
+        // ============================================================
+
+        // ---------- CONFIG ----------
+        const CHAT_API_KEY = "sk-JJog5c95JFtsOUKVUpB7H1FXLGukaXzyYa28dA6vMF17RGoM";
+        const CHAT_BASE_URL = "https://api.gapgpt.app/v1";
+        const CHAT_MODEL = "gpt-4o-mini";
+        const CHAT_MAX_TOKENS = 1000;
+        const CHAT_IMAGE_BASE = "https://image.pollinations.ai/prompt/";
+
+        // ---------- STATE ----------
+        let appData = {
+            activeChatId: null,
+            chats: [],
+            messages: {}
+        };
+
+        let settings = {
+            theme: 'dark',
+            style: 'دوستانه و صمیمی',
+            fontSize: 15,
+            memoryLimit: 20,
+            customInstruction: ''
+        };
+
+        let isProcessing = false;
+
+        // ---------- DOM REFS ----------
+        const $ = id => document.getElementById(id);
+        const msgList = $('msgList');
+        const msgInput = $('msgInput');
+        const sendBtn = $('sendBtn');
+        const chatTitle = $('chatTitle');
+        const chatStatus = $('chatStatus');
+        const toast = $('toast');
+        const chatListEl = document.getElementById('chatList');
+
+        // ---------- UTILITIES ----------
+        function makeId() {
+            return Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+        }
+
+        function escapeHTML(str) {
+            const d = document.createElement('div');
+            d.textContent = str || '';
+            return d.innerHTML;
+        }
+
+        function formatTime(ts) {
+            try {
+                return new Intl.DateTimeFormat('fa-IR', { hour: '2-digit', minute: '2-digit' }).format(new Date(ts));
+            } catch { return ''; }
+        }
+
+        function showToast(text) {
+            if (!toast) return;
+            toast.textContent = text;
+            toast.classList.add('show');
+            clearTimeout(toast._timer);
+            toast._timer = setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+
+        // ---------- STORAGE ----------
+        function saveData() {
+            try { localStorage.setItem('bardia_data', JSON.stringify(appData)); } catch (e) {}
+        }
+
+        function loadData() {
+            try {
+                const raw = localStorage.getItem('bardia_data');
+                if (raw) {
+                    const d = JSON.parse(raw);
+                    if (d.chats && d.messages) appData = d;
+                }
+            } catch (e) {}
+            if (!appData.chats || !appData.chats.length) createChat(false);
+            if (!appData.activeChatId || !findChat(appData.activeChatId)) {
+                appData.activeChatId = appData.chats[0]?.id || null;
+            }
+        }
+
+        function saveSettings() {
+            try { localStorage.setItem('bardia_settings', JSON.stringify(settings)); } catch (e) {}
+        }
+
+        function loadSettings() {
+            try {
+                const raw = localStorage.getItem('bardia_settings');
+                if (raw) {
+                    const s = JSON.parse(raw);
+                    for (let k in s) settings[k] = s[k];
+                }
+            } catch (e) {}
+            applySettings();
+        }
+
+        function applySettings() {
+            document.documentElement.style.setProperty('--font-size', settings.fontSize + 'px');
+            document.body.classList.toggle('light', settings.theme === 'light');
+            applySettingsToForm();
+        }
+
+        function applySettingsToForm() {
+            const themeEl = document.getElementById('themeSetting');
+            if (themeEl) themeEl.value = settings.theme;
+            const styleEl = document.getElementById('styleSetting');
+            if (styleEl) styleEl.value = settings.style;
+            const fontEl = document.getElementById('fontSizeSetting');
+            if (fontEl) fontEl.value = settings.fontSize;
+            const fontVal = document.getElementById('fontSizeVal');
+            if (fontVal) fontVal.textContent = settings.fontSize;
+            const memEl = document.getElementById('memorySetting');
+            if (memEl) memEl.value = settings.memoryLimit;
+            const customEl = document.getElementById('customInstruction');
+            if (customEl) customEl.value = settings.customInstruction;
+        }
+
+        // ---------- CHAT HELPERS ----------
+        function findChat(id) {
+            for (let c of appData.chats)
+                if (c.id === id) return c;
+            return null;
+        }
+
+        function getMessages() {
+            if (!appData.messages[appData.activeChatId]) {
+                appData.messages[appData.activeChatId] = [];
+            }
+            return appData.messages[appData.activeChatId];
+        }
+
+        function createChat(render = true) {
+            const id = makeId();
+            const chat = {
+                id,
+                name: 'گفتگوی جدید',
+                preview: 'برای شروع، پیامت را بنویس',
+                createdAt: Date.now(),
+                updatedAt: Date.now()
+            };
+            appData.chats.unshift(chat);
+            appData.messages[id] = [];
+            appData.activeChatId = id;
+            saveData();
+            if (render) {
+                renderMessages();
+                renderChatList();
+            }
+            return chat;
+        }
+
+        function selectChat(id) {
+            if (!findChat(id)) return;
+            appData.activeChatId = id;
+            saveData();
+            renderAll();
+            closeChatSidebar();
+        }
+
+        function deleteChat(id, e) {
+            if (e) { e.preventDefault();
+                e.stopPropagation(); }
+            if (!confirm('این گفتگو حذف شود؟')) return;
+            appData.chats = appData.chats.filter(c => c.id !== id);
+            delete appData.messages[id];
+            if (appData.activeChatId === id) {
+                appData.activeChatId = appData.chats.length ? appData.chats[0].id : createChat(false).id;
+            }
+            saveData();
+            renderAll();
+        }
+
+        function updateChatMeta() {
+            const chat = findChat(appData.activeChatId);
+            const msgs = getMessages();
+            if (!chat || !msgs.length) return;
+            const firstUser = msgs.find(m => m.role === 'user' && !m.isImage);
+            if (firstUser && chat.name === 'گفتگوی جدید') {
+                chat.name = firstUser.content.replace(/\s+/g, ' ').slice(0, 50);
+            }
+            const last = msgs[msgs.length - 1];
+            chat.preview = (last.content || 'در حال پاسخ...').replace(/\s+/g, ' ').slice(0, 65);
+            chat.updatedAt = Date.now();
+        }
+
+        // ---------- RENDER ----------
+        function renderChatList() {
+            if (!chatListEl) return;
+            const search = document.getElementById('chatSearch')?.value?.trim()?.toLowerCase() || '';
+            let chats = [...appData.chats].sort((a, b) => b.updatedAt - a.updatedAt);
+            let html = '';
+            for (let c of chats) {
+                const s = (c.name + ' ' + c.preview).toLowerCase();
+                if (search && !s.includes(search)) continue;
+                html += `
+                            <button class="sidebar-chat-item ${c.id === appData.activeChatId ? 'active' : ''}" data-id="${c.id}">
+                                <span class="c-name">${escapeHTML(c.name)}<span class="c-preview">${escapeHTML(c.preview)}</span></span>
+                                <span class="c-del" data-del="${c.id}">✕</span>
+                            </button>
+                        `;
+            }
+            if (!html) html =
+            '<div style="padding:20px;text-align:center;color:#777d8d;font-size:12px;">گفتگویی نیست</div>';
+            chatListEl.innerHTML = html;
+        }
+
+        function renderMessages() {
+            if (!msgList) return;
+            const msgs = getMessages();
+            if (!msgs || !msgs.length) {
+                msgList.innerHTML = `
+                            <div class="chat-welcome">
+                                <div class="logo-big">
+                                    <img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو بردیا" />
+                                </div>
+                                <h1>سلام، من بردیا هستم</h1>
+                                <p>برای نوشتن، یادگیری، برنامه‌نویسی و ایده‌پردازی کنارت هستم.</p>
+                                <div class="chat-suggestion-grid">
+                                    ${suggestionHTML('یک متن حرفه‌ای بنویس', 'نوشتن و بازنویسی', 'بهبود نوشته')}
+                                    ${suggestionHTML('کد کامل برای پروژه بنویس', 'برنامه‌نویسی', 'ساخت کد')}
+                                    ${suggestionHTML('این موضوع را ساده آموزش بده', 'آموزش', 'یادگیری عمیق')}
+                                    ${suggestionHTML('چند ایده خلاقانه بده', 'ایده‌پردازی', 'خلاقیت')}
+                                </div>
+                            </div>
+                        `;
+                return;
+            }
+            let html = '';
+            for (let m of msgs) {
+                html += messageHTML(m);
+            }
+            msgList.innerHTML = html;
+            scrollToBottom();
+        }
+
+        function suggestionHTML(prompt, title, desc) {
+            return `
+                        <button class="chat-suggestion" data-sug="${escapeHTML(prompt)}">
+                            <span class="s-icon"><svg viewBox="0 0 24 24"><path d="M12 3 14.2 9.8 21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+                            <span><strong>${title}</strong><small>${desc}</small></span>
+                        </button>
+                    `;
+        }
+
+        function messageHTML(m) {
+            const isUser = m.role === 'user';
+            const isImage = m.role === 'image';
+            let content = '';
+            let roleName = isUser ? 'شما' : 'بردیا';
+            let extraClass = '';
+            let avatarHTML = '';
+
+            if (isImage) {
+                content = `<img src="${escapeHTML(m.content)}" alt="تصویر" loading="lazy" />`;
+                roleName = 'تصویر';
+                extraClass = 'assistant';
+                avatarHTML =
+                    `<svg viewBox="0 0 48 48"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="8.5" r="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M21 15l-5-5-5 5-4-4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+            } else if (m.loading) {
+                content = `<div class="typing-dots"><i></i><i></i><i></i></div>`;
+                avatarHTML =
+                    `<img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو" />`;
+            } else {
+                content = escapeHTML(m.content);
+                avatarHTML = isUser ?
+                    `<svg viewBox="0 0 48 48"><circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c.5-4 2.8-6 7-6s6.5 2 7 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>` :
+                    `<img src="https://cdn.imgurl.ir/uploads/e500609_InShot_20260807_090002353.png" alt="لوگو" />`;
+            }
+
+            let actions = '';
+            if (!m.loading && !isImage) {
+                actions = `
+                            <div style="display:flex;gap:4px;margin-top:6px;opacity:0.6;">
+                                <button class="chat-icon-btn" style="width:28px;height:28px;border-radius:8px;border:1px solid rgba(255,255,255,.08);background:transparent;color:#b6bac6;" data-copy="${m.id}">
+                                    <svg viewBox="0 0 24 24" style="width:13px;height:13px;"><rect x="8" y="8" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+                                </button>
+                                ${!isUser ? `
+                                <button class="chat-icon-btn" style="width:28px;height:28px;border-radius:8px;border:1px solid rgba(255,255,255,.08);background:transparent;color:#b6bac6;" data-regen="${m.id}">
+                                    <svg viewBox="0 0 24 24" style="width:13px;height:13px;"><path d="M19 8a7.5 7.5 0 1 0 1 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M19 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </button>` : ''}
+                            </div>
+                        `;
+            }
+
+            return `
+                        <div class="chat-msg ${isUser ? 'user' : 'assistant'} ${extraClass}">
+                            <div class="chat-avatar">
+                                ${avatarHTML}
+                            </div>
+                            <div class="chat-msg-content">
+                                <div class="chat-msg-head">
+                                    <strong>${roleName}</strong>
+                                    <time>${formatTime(m.createdAt)}</time>
+                                </div>
+                                <div class="chat-msg-text">${content}</div>
+                                ${actions}
+                            </div>
+                        </div>
+                    `;
+        }
+
+        function renderHeader() {
+            if (!chatTitle) return;
+            const chat = findChat(appData.activeChatId);
+            chatTitle.textContent = chat ? chat.name : 'گفتگوی جدید';
+        }
+
+        function renderAll() {
+            renderHeader();
+            renderMessages();
+            renderChatList();
+        }
+
+        function scrollToBottom() {
+            const container = document.querySelector('.chat-messages');
+            setTimeout(() => { if (container) container.scrollTop = container.scrollHeight; }, 50);
+        }
+
+        // ---------- MESSAGE OPERATIONS ----------
+        function addMessage(role, content, loading = false, extra = {}) {
+            const msg = { id: makeId(), role, content, createdAt: Date.now(), loading, ...extra };
+            getMessages().push(msg);
+            updateChatMeta();
+            saveData();
+            renderAll();
+
+            // ارسال پیام به API با action=message
+            if (role === 'user' && !loading && currentUser) {
+                sendToAPI('message', {
+                    emale: currentUser.email || '',
+                    name: currentUser.name || '',
+                    fhoto: '0',
+                    message: content,
+                    translate: 'فارسی'
+                });
+            }
+
+            return msg;
+        }
+
+        // ---------- API CALLS ----------
+        async function callChatAPI(messages) {
+            const systemPrompt = getSystemPrompt();
+            const fullMessages = [
+                { role: 'system', content: systemPrompt },
+                ...messages
+            ];
+
+            const limit = settings.memoryLimit;
+            if (limit > 0 && fullMessages.length > limit + 1) {
+                fullMessages.splice(1, fullMessages.length - limit - 1);
+            }
+
+            const response = await fetch(CHAT_BASE_URL + '/chat/completions', {
+                method: 'POST',
+                headers: {
+                    'Authorization': 'Bearer ' + CHAT_API_KEY,
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    model: CHAT_MODEL,
+                    max_tokens: CHAT_MAX_TOKENS,
+                    temperature: 0.85,
+                    messages: fullMessages
+                })
+            });
+
+            if (!response.ok) {
+                const err = await response.text();
+                throw new Error('API Error: ' + response.status + ' - ' + err);
+            }
+
+            const data = await response.json();
+            if (!data.choices || !data.choices[0] || !data.choices[0].message) {
+                throw new Error('Invalid response from API');
+            }
+            return data.choices[0].message.content;
+        }
+
+        async function callTranslateAPI(text, from, to) {
+            const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(text) + '&langpair=' + from +
+                '|' + to;
+            const response = await fetch(url);
+            if (!response.ok) throw new Error('Translation API error');
+            const data = await response.json();
+            if (data.responseData && data.responseData.translatedText) {
+                // ارسال ترجمه به API با action=translate
+                if (currentUser) {
+                    sendToAPI('translate', {
+                        emale: currentUser.email || '',
+                        name: currentUser.name || '',
+                        fhoto: '0',
+                        message: text + ' → ' + data.responseData.translatedText
+                    });
+                }
+                return data.responseData.translatedText;
+            }
+            throw new Error('Invalid translation response');
+        }
+
+        async function callImageAPI(prompt) {
+            const sysPrompt =
+                "You are a professional image prompt generator. Create a detailed, professional prompt in English. Include: subject, style, colors, lighting, mood, composition. Return ONLY the prompt text.";
+            const fullMsgs = [{ role: 'system', content: sysPrompt }, { role: 'user', content: prompt }];
+
+            const response = await fetch(CHAT_BASE_URL + '/chat/completions', {
+                method: 'POST',
+                headers: {
+                    'Authorization': 'Bearer ' + CHAT_API_KEY,
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    model: CHAT_MODEL,
+                    max_tokens: 200,
+                    temperature: 0.7,
+                    messages: fullMsgs
+                })
+            });
+
+            if (!response.ok) throw new Error('Failed to generate prompt');
+            const data = await response.json();
+            const imagePrompt = data.choices[0].message.content.trim();
+
+            const seed = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+            return CHAT_IMAGE_BASE + encodeURIComponent(imagePrompt) + '+' + seed;
+        }
+
+        function getSystemPrompt() {
+            let base =
+                `تو بردیا هستی، یه هوش مصنوعی فارسی‌زبان با شخصیت گرم و صمیمی.
+                        مثل یه دوست خوب با کاربر حرف بزن. کاملاً فارسی صحبت کن.
+                        🎯 هویت: ساخته شده توسط محمد حسین زمانی`;
+
+            if (settings.style && settings.style !== 'دوستانه و صمیمی') {
+                base += `\n🎯 سبک: ${settings.style}`;
+            }
+            if (settings.customInstruction) {
+                base += `\n📌 دستور سفارشی: ${settings.customInstruction}`;
+            }
+            return base;
+        }
+
+        // ---------- SEND MESSAGE ----------
+        async function sendMessage() {
+            if (isProcessing) return;
+            const text = msgInput.value.trim();
+            if (!text) return;
+
+            msgInput.value = '';
+            resizeInput();
+            updateSendButton();
+            isProcessing = true;
+            sendBtn.disabled = true;
+            if (chatStatus) chatStatus.textContent = 'در حال فکر کردن...';
+
+            addMessage('user', text);
+
+            const loadingMsg = addMessage('assistant', '', true);
+
+            try {
+                const msgs = getMessages().filter(m => !m.loading && m.role !== 'image');
+                const history = msgs.map(m => ({ role: m.role, content: m.content }));
+
+                let reply = await callChatAPI(history);
+
+                if (reply.length > 400 && !reply.match(/[.!?]\s*$/)) {
+                    try {
+                        const cont = await callChatAPI([
+                            ...history,
+                            { role: 'assistant', content: reply },
+                            { role: 'user', content: 'ادامه پاسخ قبلی را کامل کن' }
+                        ]);
+                        if (cont && cont.length > 10) {
+                            reply = reply + ' ' + cont;
+                        }
+                    } catch (e) {}
+                }
+
+                const msgs2 = getMessages();
+                const idx = msgs2.findIndex(m => m.id === loadingMsg.id);
+                if (idx > -1) msgs2.splice(idx, 1);
+
+                addMessage('assistant', reply);
+                if (chatStatus) chatStatus.textContent = 'آماده گفتگو';
+
+            } catch (error) {
+                const msgs3 = getMessages();
+                const idx2 = msgs3.findIndex(m => m.id === loadingMsg.id);
+                if (idx2 > -1) msgs3.splice(idx2, 1);
+                addMessage('assistant', 'خطا: ' + error.message);
+                if (chatStatus) chatStatus.textContent = 'خطا در اتصال';
+                showToast('خطا: ' + error.message);
+            }
+
+            isProcessing = false;
+            sendBtn.disabled = msgInput.value.trim().length === 0;
+            updateSendButton();
+        }
+
+        // ---------- TRANSLATION ----------
+        async function performTranslate() {
+            const input = document.getElementById('transInput');
+            const text = input.value.trim();
+            if (!text) { showToast('متن را وارد کنید'); return; }
+
+            const dir = document.getElementById('transDir').value;
+            const [from, to] = dir.split('-');
+
+            const btn = document.getElementById('transExec');
+            if (btn) {
+                btn.disabled = true;
+                btn.textContent = 'در حال ترجمه...';
+            }
+
+            try {
+                const result = await callTranslateAPI(text, from, to);
+                const resultEl = document.getElementById('transResult');
+                if (resultEl) resultEl.innerHTML = escapeHTML(result);
+                showToast('ترجمه انجام شد');
+            } catch (error) {
+                const resultEl = document.getElementById('transResult');
+                if (resultEl) resultEl.innerHTML = 'خطا: ' + error.message;
+                showToast('خطا در ترجمه');
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.textContent = 'ترجمه';
+                }
+            }
+        }
+
+        // ---------- UI HELPERS ----------
+        function resizeInput() {
+            if (!msgInput) return;
+            msgInput.style.height = 'auto';
+            msgInput.style.height = Math.min(msgInput.scrollHeight, 120) + 'px';
+        }
+
+        function updateSendButton() {
+            if (!sendBtn || !msgInput) return;
+            sendBtn.disabled = msgInput.value.trim().length === 0 || isProcessing;
+        }
+
+        function copyMessage(id) {
+            const msgs = getMessages();
+            const m = msgs.find(x => x.id === id);
+            if (!m) return;
+            const text = m.content || '';
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(text).then(() => showToast('کپی شد')).catch(() => fallbackCopy(text));
+            } else {
+                fallbackCopy(text);
+            }
+        }
+
+        function fallbackCopy(text) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy');
+                showToast('کپی شد'); } catch (e) { showToast('کپی نشد'); }
+            document.body.removeChild(ta);
+        }
+
+        async function regenerate() {
+            const msgs = getMessages();
+            let lastUser = null,
+                lastAssistant = null;
+            for (let i = msgs.length - 1; i >= 0; i--) {
+                if (!lastAssistant && msgs[i].role === 'assistant' && !msgs[i].loading) lastAssistant = msgs[i];
+                if (!lastUser && msgs[i].role === 'user' && !msgs[i].isImage) lastUser = msgs[i];
+                if (lastAssistant && lastUser) break;
+            }
+            if (!lastAssistant || !lastUser) { showToast('پیامی برای بازتولید نیست'); return; }
+
+            const idx = msgs.findIndex(m => m.id === lastAssistant.id);
+            if (idx > -1) msgs.splice(idx, 1);
+            saveData();
+            renderAll();
+
+            const loadingMsg = addMessage('assistant', '', true);
+            isProcessing = true;
+            sendBtn.disabled = true;
+            if (chatStatus) chatStatus.textContent = 'در حال بازتولید...';
+
+            try {
+                const history = msgs.filter(m => m.role !== 'image').map(m => ({ role: m.role, content: m.content }));
+                const reply = await callChatAPI(history);
+
+                const msgs2 = getMessages();
+                const idx2 = msgs2.findIndex(m => m.id === loadingMsg.id);
+                if (idx2 > -1) msgs2.splice(idx2, 1);
+                addMessage('assistant', reply);
+                if (chatStatus) chatStatus.textContent = 'آماده گفتگو';
+            } catch (error) {
+                const msgs3 = getMessages();
+                const idx3 = msgs3.findIndex(m => m.id === loadingMsg.id);
+                if (idx3 > -1) msgs3.splice(idx3, 1);
+                addMessage('assistant', 'خطا: ' + error.message);
+                if (chatStatus) chatStatus.textContent = 'خطا';
+            }
+            isProcessing = false;
+            sendBtn.disabled = msgInput.value.trim().length === 0;
+            updateSendButton();
+        }
+
+        // ===== ذخیره تنظیمات از فرم =====
+        function saveSettingsFromForm() {
+            const themeEl = document.getElementById('themeSetting');
+            const styleEl = document.getElementById('styleSetting');
+            const fontEl = document.getElementById('fontSizeSetting');
+            const memEl = document.getElementById('memorySetting');
+            const customEl = document.getElementById('customInstruction');
+
+            if (themeEl) settings.theme = themeEl.value;
+            if (styleEl) settings.style = styleEl.value;
+            if (fontEl) settings.fontSize = parseInt(fontEl.value);
+            if (memEl) settings.memoryLimit = parseInt(memEl.value);
+            if (customEl) settings.customInstruction = customEl.value.trim();
+
+            saveSettings();
+            applySettings();
+            if (settingsModal) settingsModal.classList.remove('active');
+            showToast('✅ تنظیمات ذخیره شد');
+        }
+
+        // ===== EVENT BINDING (چت بات) =====
+        document.addEventListener('DOMContentLoaded', function() {
+
+            // بارگذاری وضعیت کاربر
+            loadUser();
+
+            loadSettings();
+            loadData();
+            renderAll();
+
+            // ذخیره تنظیمات
+            const saveBtn = document.getElementById('saveSettings');
+            if (saveBtn) saveBtn.addEventListener('click', saveSettingsFromForm);
+
+            // تغییر مقدار فونت در تنظیمات
+            const fontRange = document.getElementById('fontSizeSetting');
+            const fontVal = document.getElementById('fontSizeVal');
+            if (fontRange && fontVal) {
+                fontRange.addEventListener('input', function() {
+                    fontVal.textContent = this.value;
+                });
+            }
+
+            // جستجو در سایدبار
+            const searchInput = document.getElementById('chatSearch');
+            if (searchInput) {
+                searchInput.addEventListener('input', renderChatList);
+            }
+
+            // دکمه گفتگوی جدید در سایدبار
+            const newChatBtn = document.getElementById('newChatBtn');
+            if (newChatBtn) {
+                newChatBtn.addEventListener('click', () => {
+                    createChat();
+                    closeChatSidebar();
+                });
+            }
+
+            // لیست چت‌ها در سایدبار
+            if (chatListEl) {
+                chatListEl.addEventListener('click', function(e) {
+                    const del = e.target.closest('[data-del]');
+                    if (del) { deleteChat(del.dataset.del, e); return; }
+                    const item = e.target.closest('[data-id]');
+                    if (item) selectChat(item.dataset.id);
+                });
+            }
+
+            // Send
+            if (msgInput) {
+                msgInput.addEventListener('input', () => { resizeInput();
+                    updateSendButton(); });
+                msgInput.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' && e.shiftKey) {
+                        e.preventDefault();
+                        sendMessage();
+                    }
+                });
+            }
+            if (sendBtn) sendBtn.addEventListener('click', sendMessage);
+
+            // Translate - با action=translate
+            const translateBtn = document.getElementById('translateBtn');
+            if (translateBtn) {
+                translateBtn.addEventListener('click', function() {
+                    if (currentUser) {
+                        sendToAPI('translate', {
+                            emale: currentUser.email || '',
+                            name: currentUser.name || '',
+                            fhoto: '0',
+                            message: 'درخواست ترجمه'
+                        });
+                    }
+                    showToast('🔄 پنجره ترجمه در نسخه کامل فعال است');
+                });
+            }
+
+            // Tools
+            const toolsBtn = document.getElementById('toolsBtn');
+            if (toolsBtn) {
+                toolsBtn.addEventListener('click', () => {
+                    showToast('🛠 ابزارها در نسخه کامل فعال هستند');
+                });
+            }
+
+            // Message actions (copy, regenerate, suggestion)
+            if (msgList) {
+                msgList.addEventListener('click', function(e) {
+                    const sug = e.target.closest('[data-sug]');
+                    if (sug) {
+                        if (msgInput) {
+                            msgInput.value = sug.dataset.sug;
+                            resizeInput();
+                            updateSendButton();
+                            msgInput.focus();
+                        }
+                        return;
+                    }
+                    const copy = e.target.closest('[data-copy]');
+                    if (copy) { copyMessage(copy.dataset.copy); return; }
+                    const regen = e.target.closest('[data-regen]');
+                    if (regen) { regenerate(); return; }
+                });
+            }
+
+            // Rename
+            const renameBtn = document.getElementById('renameBtn');
+            if (renameBtn) {
+                renameBtn.addEventListener('click', () => {
+                    const chat = findChat(appData.activeChatId);
+                    if (!chat) return;
+                    const name = prompt('نام جدید:', chat.name);
+                    if (name && name.trim()) {
+                        chat.name = name.trim().slice(0, 100);
+                        chat.updatedAt = Date.now();
+                        saveData();
+                        renderAll();
+                    }
+                });
+            }
+
+            // Clear
+            const clearBtn = document.getElementById('clearBtn');
+            if (clearBtn) {
+                clearBtn.addEventListener('click', () => {
+                    if (!confirm('همه پیام‌ها پاک شوند؟')) return;
+                    appData.messages[appData.activeChatId] = [];
+                    const chat = findChat(appData.activeChatId);
+                    if (chat) {
+                        chat.name = 'گفتگوی جدید';
+                        chat.preview = 'برای شروع، پیامت را بنویس';
+                        chat.updatedAt = Date.now();
+                    }
+                    saveData();
+                    renderAll();
+                });
+            }
+
+            resizeInput();
+            updateSendButton();
+        });
+
+        // ===== CONSOLE ART =====
+        console.log('%c🚀 BARDIA AI', 'font-size:32px; font-weight:900; color:#00BFFF;');
+        console.log('%cساخته شده توسط محمد حسین زمانی', 'font-size:14px; color:#8A2BE2;');
+        console.log('%cآینده هوش مصنوعی', 'font-size:12px; color:rgba(255,255,255,0.3);');
+        console.log('%c🔗 eitaaman.ir.litesite.ir', 'font-size:12px; color:#00BFFF;');
+    </script>
+
+</body>
+</html>
